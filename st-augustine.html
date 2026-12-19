@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Augustine insider guide | Guest Insiders Guide</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Where locals eat, explore and spend the day in St. Augustine: waterfront and historic dining, attractions, St. George Street, beaches, time on the water and a 48-hour plan.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="St. Augustine insider guide | Guest Insiders Guide">
+<meta property="og:description" content="Where locals eat, explore and spend the day in St. Augustine: waterfront and historic dining, attractions, St. George Street, beaches, time on the water and a 48-hour plan.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/hero-bay-lights.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/st-augustine">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/st-augustine">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero{min-height:min(92vh,760px)}
+.hero .in{padding:120px max(5vw,16px) 64px;align-self:center}
+.hero h1{font-size:clamp(38px,6vw,64px);max-width:13ch}
+.hero h1 i{font-weight:600}
+.hero p{font-size:18px;max-width:46ch;margin-top:14px;color:#e7e9f3}
+.search{margin-top:26px;display:flex;max-width:560px;background:#fff;border-radius:999px;padding:5px;box-shadow:0 10px 30px rgb(0 0 0/.3)}
+.search input{flex:1;border:0;background:transparent;color:#172338;font-size:16px;padding:0 18px;min-height:46px;outline:none}
+.search input::placeholder{color:#6b7488}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid rgb(255 255 255/.5);background:rgb(14 28 51/.5);color:#fff;cursor:pointer}
+.chip:hover{background:rgb(255 255 255/.2)}
+.credit{position:absolute;right:16px;bottom:12px;z-index:1;font-size:13px;color:#d9deea}
+@media(max-width:700px){.hero{min-height:auto}.hero .in{padding-top:130px;align-self:end}}
+
+.season{background:var(--coral);color:#fff;padding:14px max(5vw,16px)}
+.season .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.season b{font-family:"Playfair Display",Georgia,serif;font-size:20px}
+.season a{color:#fff;font-weight:700}
+
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.count{color:var(--soft);font-size:15px;min-height:24px;margin-bottom:18px}
+.count button{border:0;background:none;color:var(--coralInk);font-weight:700;cursor:pointer;text-decoration:underline;padding:0 4px;min-height:24px}
+.empty{padding:28px;border:1.5px dashed var(--line);border-radius:18px;color:var(--soft)}
+.card.new{border-color:var(--coral)}
+
+.feat{background:var(--sand)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin-top:30px}
+.fgrid .side{display:grid;gap:18px}
+.fc{position:relative;border-radius:20px;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;min-height:230px;text-decoration:none;background:var(--navy)}
+.fc.big{min-height:480px}
+.fc>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.fc:hover>img{transform:scale(1.03)}
+.fc::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgb(10 20 38/.88) 0%,rgb(10 20 38/.35) 55%,rgb(10 20 38/.1))}
+.fc>*:not(img){position:relative;z-index:1}
+.fc .tag{align-self:flex-start;font-size:13px;font-weight:700;background:#fff;color:var(--navy);padding:5px 12px;border-radius:999px;margin-bottom:auto}
+.fc h3{font-size:clamp(24px,3vw,34px);margin-top:18px}
+.fc p{color:#eef0f6;margin-top:6px;max-width:42ch}
+.fc .more{margin-top:12px;font-weight:700;text-decoration:underline}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}.fc.big{min-height:380px}}
+
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:32px;margin-top:34px}
+.day h3{font-size:26px;margin-bottom:16px}
+.stop{display:grid;grid-template-columns:84px minmax(0,1fr) 76px;gap:14px;padding-bottom:22px;position:relative}
+.stop::before{content:"";position:absolute;left:91px;top:12px;bottom:0;width:2px;background:var(--line)}
+.stop:last-child::before{display:none}
+.stop .t{font-weight:700;font-size:14px;color:var(--sea);padding-top:2px}
+.stop .b{padding-left:18px;position:relative}
+.stop .b::before{content:"";position:absolute;left:-1px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px var(--bg)}
+.stop .b strong{display:block;font-size:17px}
+.stop .b span{color:var(--soft);font-size:15px}
+.stop .b a{font-size:15px;font-weight:700;color:var(--coralInk)}
+.stop img{width:76px;height:76px;border-radius:12px;object-fit:cover}
+@media(max-width:480px){.stop{grid-template-columns:70px minmax(0,1fr) 60px}.stop::before{left:77px}.stop img{width:60px;height:60px}}
+
+.perks{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.perks>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.25}
+.pk{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.perks .lede{color:#dfe5ef}
+form.join{display:grid;gap:12px;background:#fff;color:#172338;border-radius:20px;padding:24px}
+form.join label{font-weight:700;font-size:15px;display:grid;gap:6px}
+form.join input{min-height:46px;border:1.5px solid #cfd5e1;border-radius:10px;padding:0 14px;font-size:16px;background:#fff;color:#172338}
+form.join .err{color:#b8403a;font-size:14px;font-weight:500}
+form.join .ok{background:#e7f4f6;color:#11515d;border-radius:10px;padding:12px 14px;font-size:15px}
+form.join small{color:#5b667c;font-size:13px}
+@media(max-width:760px){.pk{grid-template-columns:minmax(0,1fr)}}
+
+.adv-band .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:end}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px;margin-top:40px}
+.stat{border-top:3px solid var(--coral);padding-top:14px}
+.stat b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(40px,5vw,58px);line-height:1;font-variant-numeric:tabular-nums}
+.stat span{color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:40px}
+.step{background:var(--tint);border-radius:18px;padding:20px 22px}
+.step strong{display:block;font-size:18px;margin-bottom:4px}
+.step p{color:var(--soft);font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:760px){.adv-band .top{grid-template-columns:minmax(0,1fr)}}
+
+.markets{background:var(--sand)}
+.mk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;align-items:center}
+#globe{width:100%;aspect-ratio:1;display:block;color:var(--ink)}
+.mlist{display:grid;gap:10px;margin-top:24px;max-width:440px}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.mrow em{font-style:normal;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;background:#1f7a8c;color:#fff}
+.mrow.soon{border-style:dashed;color:var(--soft)}
+.mrow.soon em{background:transparent;color:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
+@media(max-width:760px){.mk{grid-template-columns:minmax(0,1fr)}#globe{max-width:340px;margin:0 auto}}
+</style>
+</head>
+<body data-city="st-augustine">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="st-augustine.html" aria-label="Guest Insiders Guide, St. Augustine home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">St. Augustine <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="#eat">Eat &amp; drink</a>
+      <a href="#do">Things to do</a>
+      <a href="#water">Beaches &amp; water</a>
+      <a href="#plan">48 hours</a>
+      <a href="#perks">Perks</a>
+    </nav>
+    <a class="btn adv" href="#advertise">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <p class="city">Browsing <b>St. Augustine, FL</b> · <a href="cities.html">change city</a></p>
+  <a href="#eat">Eat &amp; drink</a>
+  <a href="#do">Things to do</a>
+  <a href="#water">Beaches &amp; water</a>
+  <a href="#plan">48 hours in St. Augustine</a>
+  <a href="#perks">Guest perks</a>
+  <a class="btn" href="#advertise">Advertise with us</a>
+</div>
+
+<main id="top">
+<section class="hero">
+  <img src="images/hero-bay-lights.jpg" alt="Tall ships lit with white lights on Matanzas Bay at dusk, St. Augustine" fetchpriority="high">
+  <div class="in">
+    <h1>St. Augustine, the way <i>locals</i> see it.</h1>
+    <p>Restaurants, tours, beaches and hidden spots picked by the hospitality pros and longtime locals who live here.</p>
+    <form class="search" id="searchForm" role="search">
+      <label for="q" class="vh">Search the guide</label>
+      <input id="q" type="search" placeholder="Try waterfront, coffee, ghost tour…" autocomplete="off">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="chips" id="chips"></div>
+  </div>
+  <span class="credit">Matanzas Bay at dusk</span>
+</section>
+
+<div class="season">
+  <div class="wrap">
+    <span><b>Nights of Lights is on now.</b> Millions of white lights across the old city every evening this season.</span>
+    <a href="https://www.citystaug.com/515/Light-Up-Night">Where to see them</a>
+  </div>
+</div>
+
+<section class="band" id="guide">
+  <div class="wrap">
+    <h2>Find your spot</h2>
+    <p class="lede">Pick a category or search above. Every place here is one our team actually goes to.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Filter the guide"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band feat" id="featured">
+  <div class="wrap">
+    <h2>Insider favorites</h2>
+    <p class="lede">Where we send friends who visit. Featured partners are marked, so guests always know.</p>
+    <div class="fgrid">
+      <a class="fc big" href="https://collagestaug.com/">
+        <img src="images/collage.jpg" alt="Plated seafood dish at Collage restaurant" loading="lazy">
+        <span class="tag">Featured restaurant</span>
+        <h3>Collage</h3>
+        <p>An intimate fine-dining room in the historic district. Book ahead, especially during Nights of Lights.</p>
+        <span class="more">View the menu</span>
+      </a>
+      <div class="side">
+        <a class="fc" href="https://prohibitionkitchen.com/">
+          <img src="images/prohibition-kitchen.jpg" alt="Prohibition Kitchen sign on St. George Street" loading="lazy">
+          <span class="tag">Guest Insiders favorite</span>
+          <h3>Prohibition Kitchen</h3>
+          <p>Gastropub on St. George Street with live music most nights.</p>
+        </a>
+        <a class="fc" href="https://www.thecolonialoakmusicpark.com/">
+          <img src="images/colonial-oak.jpg" alt="Crowd at an outdoor live music stage under string lights" loading="lazy">
+          <span class="tag">Featured partner</span>
+          <h3>Colonial Oak Music Park</h3>
+          <p>Open-air live music under the oaks, a block off St. George Street.</p>
+        </a>
+      </div>
+    </div>
+    <p class="note">Sample placements using businesses from the current site, to show advertisers how a featured listing looks.</p>
+  </div>
+</section>
+
+<section class="band" id="plan">
+  <div class="wrap">
+    <h2>48 hours in St. Augustine</h2>
+    <p class="lede">A local's weekend: history in the morning, the beach after lunch, the waterfront at night.</p>
+    <div class="days" id="days"></div>
+  </div>
+</section>
+
+<section class="band perks" id="perks">
+  <img src="images/st-george-street.jpg" alt="" loading="lazy">
+  <div class="wrap pk">
+    <div>
+      <h2>Guest perks you won't find anywhere else</h2>
+      <p class="lede">Join the insiders list for complimentary perks and discounts from our partners, plus a monthly draw to win dinner for two.</p>
+    </div>
+    <form class="join" id="joinForm" novalidate name="insiders-list" method="POST">
+      <input type="hidden" name="form-name" value="insiders-list"><input type="hidden" name="_subject" value="Insiders list sign-up from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <label for="jn">Name<input id="jn" name="name" autocomplete="name"></label>
+      <label for="je">Email<input id="je" name="email" type="email" autocomplete="email" aria-describedby="jeErr"></label>
+      <span class="err" id="jeErr" hidden>Enter an email like name@example.com</span>
+      <button class="btn" type="submit">Yes please, send me perks</button>
+      <small>You can unsubscribe at any time.</small>
+      <div class="ok" id="joinOk" hidden></div>
+    </form>
+  </div>
+</section>
+
+<section class="band adv-band" id="advertise">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2>Be the place hotel guests are told to go</h2>
+        <p class="lede">Not a directory. A recommendation. Our guides are open only to selected businesses and backed by real relationships with hotels and concierges.</p>
+      </div>
+      <div class="acts">
+        <a class="btn" href="advertise.html#inquire">Book a free marketing consult</a>
+        <a class="btn ghost" href="#featured">See a featured listing</a>
+        <a class="btn ghost" href="advertise.html">How advertising works</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-to="20" data-suf="+">20+</b><span>years in hospitality marketing</span></div>
+      <div class="stat"><b data-to="50" data-suf="+">50+</b><span>hotels and properties</span></div>
+      <div class="stat"><b data-to="100000">100,000</b><span>printed guides, Jan–Apr 2027</span></div>
+      <div class="stat"><b data-to="13">13</b><span>restaurants in the Historic Dining Guide</span></div>
+    </div>
+    <div class="steps">
+      <div class="step"><strong>Reach out</strong><p>Fill in the short form, call or email. It takes two minutes.</p></div>
+      <div class="step"><strong>Planning call</strong><p>We talk through your goals, the guests you want and your budget.</p></div>
+      <div class="step"><strong>Your custom plan</strong><p>Digital listing, printed guides, concierge referral cards and seasonal campaigns, mixed to fit.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band markets" id="markets">
+  <div class="wrap mk">
+    <div>
+      <h2>One guide, more cities</h2>
+      <p class="lede">The same insider approach, built so each new market gets its own guide without starting over. Pick a city and the whole site follows.</p>
+      <div class="mlist">
+        <div class="mrow"><strong>St. Augustine, FL</strong><em>Live</em></div>
+        <a class="mrow" href="st-pete.html" style="text-decoration:none"><strong>St. Pete, FL</strong><em>Preview</em></a>
+        <a class="mrow" href="clearwater.html" style="text-decoration:none"><strong>Clearwater, FL</strong><em>Preview</em></a>
+        <a class="mrow" href="jax-beach.html" style="text-decoration:none"><strong>Jax Beach, FL</strong><em>Preview</em></a>
+        <a class="mrow" href="new-orleans.html" style="text-decoration:none"><strong>New Orleans, LA</strong><em>Preview</em></a>
+        <a class="mrow" href="key-west.html" style="text-decoration:none"><strong>Key West, FL</strong><em>Preview</em></a>
+        <a class="mrow soon" href="cities.html" style="text-decoration:none"><span>6 more cities, from Tampa to Charleston</span><em>Soon</em></a>
+        <a class="mrow soon" href="cities.html#next" style="text-decoration:none"><span>Your city?</span><em>Tell us</em></a>
+      </div>
+    </div>
+    <canvas id="globe" role="img" aria-label="Spinning globe with pins on all 12 Guest Insiders cities"></canvas>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="st-augustine.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Written by the people who live and work in St. Augustine.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Eat &amp; drink</h4><ul>
+        <li><a href="waterfront-dining.html">Waterfront dining</a></li>
+        <li><a href="historic-dining.html">Historic dining</a></li>
+        <li><a href="breakfast-and-lunch.html">Breakfast &amp; lunch</a></li>
+        <li><a href="coffee-and-bakeries.html">Coffee &amp; bakeries</a></li>
+        <li><a href="pubs-and-taverns.html">Pubs &amp; taverns</a></li></ul></div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="historic-attractions.html">Attractions</a></li>
+        <li><a href="st-george-street.html">St. George Street</a></li>
+        <li><a href="shopping-and-galleries.html">Shopping</a></li>
+        <li><a href="beaches.html">Beaches</a></li>
+        <li><a href="on-the-water.html">On the water</a></li>
+        <li><a href="experiences.html">Experiences</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="#advertise">Advertise</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html">All cities</a></li>
+
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script src="globe.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const site='https://guestinsidersguide.com/';
+const items=[
+{c:'eat',img:'waterfront-dining',t:'Waterfront dining',d:'Dinner with a view of Matanzas Bay, the rivers and the ocean. Ten spots, from rooftops to toes-in-the-sand.',h:'waterfront-dining.html',k:'waterfront date night sunset seafood rooftop',n:1},
+{c:'eat',img:'historic-dining',t:'Historic dining',d:'Thirteen restaurants in gristmills, Gilded Age hotels and an old ice plant.',h:'historic-dining.html',k:'history date night',n:1},
+{c:'eat',img:'breakfast-lunch',t:'Breakfast & lunch',d:'Southern biscuits, Sunday brunch with live music and lobster rolls. Ten spots locals love.',h:'breakfast-and-lunch.html',k:'kids morning brunch',n:1},
+{c:'eat',img:'coffee-bakeries',t:'Coffee & bakeries',d:'Local roasters, a historic bakery, chocolate tours and ice cream sandwiches. Fifteen sweet stops.',h:'coffee-and-bakeries.html',k:'coffee rainy day dessert morning ice cream chocolate',n:1},
+{c:'eat',img:'pubs-taverns',t:'Pubs & taverns',d:'Historic hotel bars, wine courtyards and free music under the oaks. Ten favorite watering holes.',h:'pubs-and-taverns.html',k:'nightlife music beer cocktails wine happy hour',n:1},
+{c:'do',img:'attractions',t:'Historic attractions',d:'The Castillo, the Lightner Museum, the Lighthouse and more.',h:'historic-attractions.html',k:'history kids rainy day museum fort lighthouse free',n:1},
+{c:'do',img:'st-george-street',t:'St. George Street',d:'The walkable heart of the old city: shops, sweets and street music.',h:'st-george-street.html',k:'walk kids shopping history music',n:1},
+{c:'do',img:'shopping-galleries',t:'Shopping & galleries',d:'Local makers, antiques and art galleries off the main drag.',h:'shopping-and-galleries.html',k:'rainy day art gifts jewelry wine',n:1},
+{c:'do',img:'tours',t:'Tours',d:'Trolleys, ghost walks and boat tours with local guides.',h:'https://tourpass.com/st-augustine/max/',k:'kids ghost tour night trolley'},
+{c:'water',img:'beaches',t:'Beaches',d:'More than 20 miles of coastline, from Vilano to St. Augustine Beach.',h:'beaches.html',k:'kids waterfront sunset surf state park pier yoga',n:1},
+{c:'water',img:'on-the-water',t:'On the water',d:'Sunset cruises, kayaks, surf lessons, fishing charters and dolphin tours.',h:'on-the-water.html',k:'waterfront date night sunset boat surf kids kayak dolphin fishing parasail',n:1}];
+const cats={all:'All',eat:'Eat & drink',do:'Things to do',water:'Beaches & water'};
+const chips=['Waterfront','Coffee','Rainy day','With kids','Date night','Ghost tour'];
+const url=h=>/^http|\.html($|#)/.test(h)?h:site+h;
+let cat='all',q='';
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+$('#tabs').innerHTML=Object.entries(cats).map(([k,v])=>`<button class="tab" id="tab-${k}" data-c="${k}" aria-pressed="${k==='all'}">${esc(v)}</button>`).join('');
+$('#chips').innerHTML=chips.map(c=>`<button class="chip" type="button" data-q="${c}">${c}</button>`).join('');
+
+function render(){
+  const words=q.toLowerCase().replace('with ','').split(/\s+/).filter(Boolean);
+  const list=items.filter(x=>(cat==='all'||x.c===cat)&&words.every(w=>(x.t+' '+x.d+' '+x.k).toLowerCase().includes(w)));
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===cat)));
+  $('#count').innerHTML=(q?`${list.length} ${list.length===1?'match':'matches'} for “${esc(q)}”<button type="button" id="clr">Clear</button>`:`${list.length} guides`);
+  $('#grid').innerHTML=list.length?list.map(x=>`<a class="card ${x.c}${x.n?' new':''}" href="${url(x.h)}"><div class="art"><img src="images/${x.img}.jpg" alt="" loading="lazy"><small>${cats[x.c]}</small></div><div class="tx"><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><span class="go">${x.n?'Open the new page →':'Open the guide →'}</span></div></a>`).join(''):'<div class="empty">Nothing matches that yet. Try “beach”, “coffee” or “history”, or ask us at hello@guestinsiders.com.</div>';
+  const c=$('#clr');if(c)c.onclick=()=>{q='';$('#q').value='';render()};
+}
+render();
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){cat=b.dataset.c;render()}});
+$('#searchForm').addEventListener('submit',e=>{e.preventDefault();q=$('#q').value.trim();cat='all';render();$('#guide').scrollIntoView()});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;q=b.dataset.q;$('#q').value=q;cat='all';render();$('#guide').scrollIntoView()});
+function route(){const h=location.hash.slice(1);if(cats[h]&&h!=='all'){cat=h;q='';$('#q').value='';render();$('#guide').scrollIntoView()}}
+addEventListener('hashchange',route);route();
+
+const days=[
+{t:'Day one: the old city',s:[
+['Morning','Castillo de San Marcos','Walk the 17th-century fort walls before the midday heat.','historic-attractions.html#spot-castillo','castillo'],
+['Midday','Lunch near St. George Street','Grab a table off the main street where locals eat.','breakfast-and-lunch.html','breakfast-lunch'],
+['Afternoon','Lightner Museum','Gilded Age collections inside Flagler’s former hotel.','historic-attractions.html#spot-lightner','lightner'],
+['Evening','Dinner on the water','Sunset over Matanzas Bay and the Bridge of Lions.','waterfront-dining.html','waterfront-dining'],
+['Night','Nights of Lights or a ghost walk','Ride a trolley through the lights or join a lantern-lit tour.','https://tourpass.com/st-augustine/max/','ghost-tours']]},
+{t:'Day two: coast and water',s:[
+['Morning','St. Augustine Lighthouse','Climb to the top for the view over Anastasia Island.','historic-attractions.html#spot-lighthouse','lighthouse'],
+['Midday','Coffee and a pastry','Fuel up before the beach.','coffee-and-bakeries.html','coffee-bakeries'],
+['Afternoon','Vilano or St. Augustine Beach','Swim, surf, shell or just slow down.','beaches.html','beaches'],
+['Sunset','Out on the water','Sunset cruise, kayak or paddleboard on the bay.','on-the-water.html','on-the-water'],
+['Night','Live music downtown','End at a tavern with a band on.','pubs-and-taverns.html','pubs-taverns']]}];
+$('#days').innerHTML=days.map(d=>`<div class="day"><h3>${d.t}</h3>${d.s.map(([t,n,x,h,img])=>`<div class="stop"><span class="t">${t}</span><div class="b"><strong>${n}</strong><span>${x}</span><br><a href="${url(h)}">See the guide</a></div>${img?`<img src="images/${img}.jpg" alt="" loading="lazy">`:'<span></span>'}</div>`).join('')}</div>`).join('');
+
+$('#joinForm').addEventListener('submit',e=>{
+  e.preventDefault();const em=$('#je'),ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+  $('#jeErr').hidden=ok;em.setAttribute('aria-invalid',String(!ok));
+  if(!ok){em.focus();return}
+  const n=$('#jn').value.trim();GIG_SEND(e.target,$('#joinOk'),`Thanks${n?', '+n:''}! You’re on the insiders list.`);
+});
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const statObs=new IntersectionObserver(es=>{for(const en of es){if(!en.isIntersecting)continue;statObs.unobserve(en.target);if(still)continue;
+  const el=en.target,to=+el.dataset.to,suf=el.dataset.suf||'',t0=performance.now();
+  const step=t=>{const p=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-(1-p)**3));el.textContent=v.toLocaleString('en-US')+suf;if(p<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step)}},{threshold:.6});
+document.querySelectorAll('.stat b').forEach(b=>statObs.observe(b));
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experiences | Guest Insiders Guide</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Tours, tickets and things to do in every Guest Insiders city, curated by locals. Book on TourPass, Viator or GetYourGuide.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="Experiences | Guest Insiders Guide">
+<meta property="og:description" content="Tours, tickets and things to do in every Guest Insiders city, curated by locals. Book on TourPass, Viator or GetYourGuide.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/hero-bay-lights.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/experiences">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/experiences">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="global.css">
+</head>
+<body data-city="">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Guest Insiders Guide home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">Choose a city <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="cities.html">All cities</a>
+      <a href="experiences.html" aria-current="page">Experiences</a>
+      <a href="st-augustine.html">St. Augustine guide</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <a class="btn adv" href="advertise.html">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <a href="cities.html">All cities</a>
+  <a href="experiences.html">Experiences</a>
+  <a href="st-augustine.html">St. Augustine guide</a>
+  <a href="index.html#about">About Guest Insiders</a>
+  <a class="btn" href="advertise.html">Advertise with us</a>
+</div>
+
+<style>
+.hero{min-height:min(60vh,540px)}
+.xsearch{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;max-width:640px}
+.xsearch input{flex:1 1 260px;min-height:52px;padding:0 18px;border-radius:999px;border:0;font-size:17px;color:#172338;background:#fff}
+.xsearch .btn{margin-top:0;min-height:52px}
+.xchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.xchips button{border:0;border-radius:999px;padding:6px 14px;background:rgb(255 255 255/.16);color:#fff;font-weight:700;font-size:14px;cursor:pointer}
+.xchips button:hover{background:rgb(255 255 255/.28)}
+.xres{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-bottom:36px}
+.xres h2{font-size:28px}
+.xres .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.xres .acts .btn{margin-top:14px}
+.xres .note{color:var(--soft);font-size:14px;margin-top:14px}
+.xpts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:28px}
+.xpts div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.xpts svg{width:34px;height:34px;color:var(--coral);margin-bottom:12px}
+.xpts h3{margin-bottom:8px}
+.xpts p{color:var(--soft)}
+.xparts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+</style>
+<main>
+<section class="hero">
+  <img src="images/hero-bay-lights.jpg" alt="St. Augustine's Bridge of Lions and bayfront lit up at night" fetchpriority="high">
+  <div class="in">
+    <span class="kicker">Experiences</span>
+    <h1>The world’s best experiences curated just for you</h1>
+    <form class="xsearch" id="xForm" role="search">
+      <label class="vh" for="xq">Search for experiences and cities</label>
+      <input id="xq" list="xCities" placeholder="Search for experiences and cities" autocomplete="off">
+      <datalist id="xCities"></datalist>
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <div class="xchips" id="xChips" aria-label="Popular cities"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="xres" id="xRes" hidden aria-live="polite"></div>
+    <h2>Why book with Guest Insiders</h2>
+    <div class="xpts">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>
+        <h3>Curated, not crowded</h3><p>We bring you experiences worth your time, not hundreds of options to sort through.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        <h3>Book anytime</h3><p>Plan ahead or book the night before on TourPass, Viator or GetYourGuide.</p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+        <h3>We compare</h3><p>We compare so you don’t have to, and a TourPass adds extra savings on top.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>Booking partners</h2>
+    <p class="lede">We send you to trusted booking sites to reserve your tour or ticket.</p>
+    <div class="xparts">
+      <a class="btn" href="https://tourpass.com/st-augustine/max/">TourPass St. Augustine</a>
+      <a class="btn" href="https://tourpass.com/charleston/max/">TourPass Charleston</a>
+      <a class="btn" href="https://tourpass.com/savannah/max/">TourPass Savannah</a>
+      <a class="btn ghost" href="https://www.viator.com/">Viator</a>
+      <a class="btn ghost" href="https://www.getyourguide.com/">GetYourGuide</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="index.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Local insider guides, curated by hospitality professionals and local residents. Over 20 years in Florida hospitality.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Cities</h4><ul id="footCities"></ul></div>
+      <div><h4>Work with us</h4><ul>
+        <li><a href="advertise.html">Advertise</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html#next">Bring us to your city</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li>
+        <li><a href="cities.html#credits">Photo credits</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+document.getElementById('footCities').innerHTML=GIG_CITIES.map(c=>`<li><a href="${GIG_CITY_URL(c)}">${c.n}${GIG_OPEN(c)?'':' <small style="opacity:.7">(soon)</small>'}</a></li>`).join('');
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),C=GIG_CITIES,enc=encodeURIComponent;
+const TP={'st-augustine':'https://tourpass.com/st-augustine/max/',charleston:'https://tourpass.com/charleston/max/',savannah:'https://tourpass.com/savannah/max/'};
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+$('#xCities').innerHTML=C.map(c=>`<option value="${GIG_WHERE(c)}">`).join('');
+$('#xChips').innerHTML=C.filter(GIG_OPEN).map(c=>`<button type="button" data-q="${GIG_WHERE(c)}">${c.n}</button>`).join('');
+const find=q=>{const n=norm(q);if(!n)return null;
+  return C.find(c=>norm(GIG_WHERE(c))===n)||C.find(c=>norm(c.n)===n)||C.find(c=>n.includes(norm(c.n)))||C.find(c=>norm(c.n).startsWith(n))};
+function show(q){
+  const c=find(q),r=$('#xRes');q=q.trim();if(!q){r.hidden=true;return}
+  const nq=norm(q),term=c&&(nq===norm(GIG_WHERE(c))||nq===norm(c.n)||norm(c.n).startsWith(nq))?GIG_WHERE(c):q,btns=[];
+  if(c&&TP[c.slug])btns.push(`<a class="btn" href="${TP[c.slug]}">TourPass ${c.n}</a>`);
+  btns.push(`<a class="btn${btns.length?' ghost':''}" href="https://www.viator.com/searchResults/all?text=${enc(term)}">Viator</a>`);
+  btns.push(`<a class="btn ghost" href="https://www.getyourguide.com/s/?q=${enc(term)}">GetYourGuide</a>`);
+  const guide=c?`<a class="btn ghost" href="${GIG_CITY_URL(c)}">${GIG_OPEN(c)?c.n+' guide':c.n+' (coming soon)'}</a>`:'';
+  r.innerHTML=`<h2>Experiences ${c?'in '+c.n:'for “'+q.replace(/[<>&"]/g,'')+'”'}</h2>
+    <p class="lede" style="margin-top:8px">Choose where to see times and prices${c?', or open our local guide':''}.</p>
+    <div class="acts">${btns.join('')}${guide}</div>
+    <p class="note">Booking opens on the partner’s site.</p>`;
+  r.hidden=false;r.scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('#xForm').addEventListener('submit',e=>{e.preventDefault();show($('#xq').value)});
+$('#xChips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('#xq').value=b.dataset.q;show(b.dataset.q)});
+}
+</script>
+</body>
+</html>

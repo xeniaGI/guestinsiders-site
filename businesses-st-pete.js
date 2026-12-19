@@ -1,0 +1,32 @@
+// St. Pete listings, from the Guest Insiders St. Pete directory (every one still marked "to verify").
+// Loaded after businesses.js on St. Pete pages; same record shape.
+window.GIG_BUSINESSES=Object.assign(window.GIG_BUSINESSES||{},{
+'sp-mazzaros':{n:"Mazzaro’s Italian Market",img:"sp-mazzaros",kind:"Restaurant",addr:"2909 22nd Avenue N",web:"https://mazzarosmarket.com/",cr:"Photo: mazzarosmarket.com"},
+'sp-bellabrava':{n:"BellaBrava",img:"sp-bellabrava",kind:"Restaurant",addr:"204 Beach Drive NE",web:"https://www.bellabrava.com/",cr:"Photo: bellabrava.com"},
+'sp-allelo':{n:"Allelo",img:"sp-allelo",kind:"Restaurant",addr:"300 Beach Drive NE, Ste. 128",web:"https://www.allelostpete.com/",cr:"Photo: allelostpete.com"},
+'sp-la-v':{n:"La V Vietnamese Fusion",img:"sp-la-v",kind:"Restaurant",addr:"441 Central Ave",web:"https://lavfusion.com/",cr:"Photo: lavfusion.com"},
+'sp-the-lure':{n:"The Lure",img:"sp-the-lure",kind:"Restaurant",addr:"661 Central Ave. N.",web:"https://www.thelurestpete.com/",cr:"Photo: thelurestpete.com"},
+'sp-maple-street':{n:"Maple Street Biscuit Company",img:"sp-maple-street",kind:"Restaurant",addr:"662 Central Ave",web:"https://www.maplestreetbiscuits.com/",cr:"Photo: maplestreetbiscuits.com"},
+'sp-pho-97':{n:"Pho 97",img:"sp-pho-97",kind:"Restaurant",addr:"6800 49th St N, Pinellas Park",web:"https://pho97usa.com/",cr:"Photo: pho97usa.com"},
+'sp-parkshore-grill':{n:"Parkshore Grill",img:"sp-parkshore-grill",kind:"Restaurant",addr:"300 Beach Dr NE",web:"https://www.parkshoregrill.com/",cr:"Photo: parkshoregrill.com"},
+'sp-birch-and-vine':{n:"Birch & Vine",img:"sp-birch-and-vine",kind:"Restaurant",addr:"340 Beach Dr NE",web:"https://thebirchwood.com/birch-vine/",cr:"Photo: thebirchwood.com"},
+'sp-bandit-coffee':{n:"Bandit Coffee Co.",img:"sp-bandit-coffee",kind:"Coffee shop",addr:"2662 Central Avenue",web:"https://banditcoffee.co/"},
+'sp-black-crow':{n:"Black Crow Coffee Co.",img:"sp-black-crow",kind:"Coffee shop",addr:"Grand Central District: 2161 1st Ave S · Historic Old Northeast: 722 2nd St N",mapAddr:"2161 1st Ave S",web:"https://www.blackcrowcoffeeco.com/",cr:"Photo: blackcrowcoffeeco.com"},
+'sp-intermezzo':{n:"Intermezzo Coffee + Cocktails",img:"sp-intermezzo",kind:"Coffee shop",addr:"1111 Central Avenue",web:"https://www.intermezzo.co/",cr:"Photo: intermezzo.co"},
+'sp-say-coffee':{n:"Say Coffee House",img:"sp-say-coffee",kind:"Coffee shop",addr:"2414 Central Ave",web:"https://www.instagram.com/saycoffeehouse/"},
+'sp-paradeco':{n:"Paradeco Coffee Roasters",img:"sp-paradeco",kind:"Coffee shop",addr:"Downtown: 111 2nd Ave NE, Suite 101 · Waterfront (south St. Pete): 6800 Sunshine Skyway Ln S",mapAddr:"111 2nd Ave NE, Suite 101",web:"https://paradecocoffee.com/",cr:"Photo: paradecocoffee.com"},
+'sp-woodhouse':{n:"Woodhouse Spa St. Petersburg",img:"sp-woodhouse",kind:"Spa",addr:"75 1st St S",web:"https://locations.woodhousespas.com/florida/st-petersburg/75-1st-st-s/",cr:"Photo: locations.woodhousespas.com"},
+'sp-peak-bloom-beauty':{n:"Peak Bloom Beauty",img:"sp-peak-bloom-beauty",kind:"Spa",addr:"3030 Dr Martin Luther King Jr St N",hours:"By appointment only",web:"https://www.peakbloombeauty.com/"},
+'sp-topwater':{n:"Topwater Kayak Outpost",img:"sp-topwater",kind:"Watersports",addr:"1729 Anderson Blvd",web:"https://www.topwaterkayak.com/",cr:"Photo: topwaterkayak.com"},
+'sp-urban-kai':{n:"Urban Kai",img:"sp-urban-kai",kind:"Watersports",addr:"13090 Gandy Blvd N",web:"https://www.urbankai.com/"},
+'sp-ale-and-witch':{n:"The Ale and the Witch",img:"sp-ale-and-witch",kind:"Bar",addr:"111 2nd Ave NE, Unit 104",web:"https://www.thealeandthewitch.com/",cr:"Photo: thealeandthewitch.com"},
+'sp-rubys-elixir':{n:"Ruby’s Elixir",img:"sp-rubys-elixir",kind:"Bar",addr:"15 3rd St N",web:"https://rubyselixir.com/",cr:"Photo: rubyselixir.com"},
+'sp-st-pete-brewing':{n:"St. Pete Brewing Company",img:"sp-st-pete-brewing",kind:"Bar",addr:"544 1st Avenue North",web:"https://www.stpetebrewingcompany.com/",cr:"Photo: stpetebrewingcompany.com"},
+'sp-mastrys':{n:"Mastry’s Brewing Co.",img:"sp-mastrys",kind:"Bar",addr:"7701 Blind Pass Rd, St. Pete Beach",web:"https://mastrysbrewingco.com/",cr:"Photo: mastrysbrewingco.com"},
+'sp-pour-judgement':{n:"Pour Judgement",img:"sp-pour-judgement",kind:"Bar",addr:"269 Central Ave",web:"https://www.facebook.com/PourJudgementStPete"},
+'sp-sparrow':{n:"Sparrow Rooftop",img:"sp-sparrow",kind:"Bar",addr:"1234 Central Ave",web:"https://www.sparrowbar.com/sparrow-rooftop-at-st-petersburg",cr:"Photo: sparrowbar.com"},
+'sp-atlas':{n:"Atlas Body + Home",img:"sp-atlas",kind:"Gift shop",addr:"919 Central Ave",web:"https://www.atlasbodyandhome.com/"},
+'sp-floridarama':{n:"FloridaRAMA Tourist Trap",img:"sp-floridarama",kind:"Gift shop",addr:"2606 Fairfield Ave S",web:"https://www.floridarama.art/",cr:"Photo: floridarama.art"},
+'sp-st-pete-store':{n:"The St. Pete Store",img:"sp-st-pete-store",kind:"Gift shop",addr:"100 2nd Ave N, Ste. 150",web:"https://thestpetestore.com/",cr:"Photo: thestpetestore.com"},
+'sp-cultosaurus':{n:"Cultosaurus",img:"sp-cultosaurus",kind:"Gift shop",addr:"529 Central Ave",web:"https://cultosaurus.com/",cr:"Photo: cultosaurus.com"}
+});

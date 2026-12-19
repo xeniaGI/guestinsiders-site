@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beaches in St. Augustine</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="St. Augustine beaches: Anastasia State Park, St. Augustine Beach and pier, A Street, Crescent Beach, Vilano Beach and Fort Matanzas.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="Beaches in St. Augustine">
+<meta property="og:description" content="St. Augustine beaches: Anastasia State Park, St. Augustine Beach and pier, A Street, Crescent Beach, Vilano Beach and Fort Matanzas.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/bw-hero.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/beaches">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/beaches">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="category.css">
+</head>
+<body data-city="st-augustine">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="st-augustine.html" aria-label="Guest Insiders Guide, St. Augustine home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">St. Augustine <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="st-augustine.html#eat">Eat &amp; drink</a>
+      <a href="st-augustine.html#do">Things to do</a>
+      <a href="st-augustine.html#water" aria-current="true">Beaches &amp; water</a>
+      <a href="st-augustine.html#plan">48 hours</a>
+      <a href="st-augustine.html#perks">Perks</a>
+    </nav>
+    <a class="btn adv" href="st-augustine.html#advertise">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <p class="city">Browsing <b>St. Augustine, FL</b> · <a href="cities.html">change city</a></p>
+  <a href="st-augustine.html#eat">Eat &amp; drink</a>
+  <a href="st-augustine.html#do">Things to do</a>
+  <a href="st-augustine.html#water">Beaches &amp; water</a>
+  <a href="st-augustine.html#plan">48 hours in St. Augustine</a>
+  <a href="st-augustine.html#perks">Guest perks</a>
+  <a class="btn" href="st-augustine.html#advertise">Advertise with us</a>
+</div>
+
+<main>
+<section class="hero">
+  <img src="images/bw-hero.jpg" alt="Surfers catching waves off a St. Augustine beach" fetchpriority="high">
+  <div class="in">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="st-augustine.html">St. Augustine</a> / <a href="st-augustine.html#water">Beaches &amp; water</a> / <span aria-current="page">Beaches</span></nav>
+    <h1>Beaches &amp; state parks</h1>
+    <p>More than 20 miles of coastline: a state park, a fishing pier, surf breaks and quiet Old Florida stretches. Find the beach that fits your day.</p>
+  </div>
+</section>
+
+<nav class="sibs" aria-label="Beaches and water categories">
+  <div class="wrap">
+    <a href="beaches.html" aria-current="page">Beaches</a>
+    <a href="on-the-water.html">On the water</a>
+    <a href="https://tourpass.com/st-augustine/max/">Tours</a>
+  </div>
+</nav>
+
+<section class="band" id="list" style="padding-top:36px">
+  <div class="wrap">
+    <h2>What kind of beach day?</h2>
+    <div class="areas" id="areas" role="group" aria-label="Filter by kind of beach day"></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter beaches"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="list" id="spots"></div>
+
+    <div class="two" style="margin-top:40px">
+      <div>
+        <h2 style="font-size:clamp(26px,3vw,34px)">Know before you go</h2>
+        <p class="lede">Rip currents can occasionally become dangerous along St. Augustine’s beaches. Check local beach and surf conditions before you go in, and keep a reliable tide or surf app on your phone.</p>
+      </div>
+      <div class="know">
+        <h3>Beach access</h3>
+        <ul>
+          <li>St. Johns County keeps the official list of beach access points and beach information.</li>
+          <li><a href="https://www.sjcfl.us/beach-services/beach-access/">See the county’s beach access info</a></li>
+          <li><a href="https://www.sjcfl.us/fishing-piers/">St. Johns County fishing piers</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="own">
+      <div><h3>Run a beach business?</h3><p>Rentals, lessons, beach cafés: listings are curated and open to selected businesses.</p></div>
+      <a class="btn" href="advertise.html?city=st-augustine#inquire">Get listed</a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Keep exploring</h2>
+    <div class="grid" style="margin-top:26px">
+      <a class="card water" href="on-the-water.html"><div class="art"><img src="images/on-the-water.jpg" alt="" loading="lazy"><small>Beaches &amp; water</small></div><div class="tx"><h3>On the water</h3><p>Sunset sails, kayaks, surf lessons and dolphins.</p><span class="go">Open the guide →</span></div></a>
+      <a class="card eat" href="waterfront-dining.html"><div class="art"><img src="images/waterfront-dining.jpg" alt="" loading="lazy"><small>Eat &amp; drink</small></div><div class="tx"><h3>Waterfront dining</h3><p>Toes-in-the-sand dinners and rooftop sunsets.</p><span class="go">Open the guide →</span></div></a>
+      <a class="card eat" href="coffee-and-bakeries.html"><div class="art"><img src="images/coffee-bakeries.jpg" alt="" loading="lazy"><small>Eat &amp; drink</small></div><div class="tx"><h3>Coffee &amp; sweets</h3><p>Ice cream for the drive home.</p><span class="go">Open the guide →</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="st-augustine.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Written by the people who live and work in St. Augustine.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Eat &amp; drink</h4><ul>
+        <li><a href="waterfront-dining.html">Waterfront dining</a></li>
+        <li><a href="historic-dining.html">Historic dining</a></li>
+        <li><a href="breakfast-and-lunch.html">Breakfast &amp; lunch</a></li>
+        <li><a href="coffee-and-bakeries.html">Coffee &amp; bakeries</a></li>
+        <li><a href="pubs-and-taverns.html">Pubs &amp; taverns</a></li></ul></div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="historic-attractions.html">Attractions</a></li>
+        <li><a href="st-george-street.html">St. George Street</a></li>
+        <li><a href="shopping-and-galleries.html">Shopping</a></li>
+        <li><a href="beaches.html">Beaches</a></li>
+        <li><a href="on-the-water.html">On the water</a></li>
+        <li><a href="experiences.html">Experiences</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="st-augustine.html#advertise">Advertise</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html">All cities</a></li>
+
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+window.PAGE={
+noun:['spot','spots'],noPrice:1,
+areas:{all:['Every beach','bw-hero'],lively:['Lively & easy','st-augustine-beach'],quiet:['Quiet & natural','bw-dunes'],eats:['Beach day eats','salt-life-shack']},
+goods:{pier:'Fishing pier',food:'Food nearby',surf:'Surfing',drive:'Drive on the beach',parking:'Easy parking',nature:'Nature & trails',kayak:'Kayaking',camping:'Camping',music:'Live music'},
+items:[
+{id:'st-aug-beach',area:'lively',good:['pier','food'],
+ d:'One of the most popular, easiest beaches to reach: a wide sandy shoreline, a fishing pier, beachfront parks and cafés nearby. A full beach day just minutes from downtown.'},
+{id:'anastasia',area:'quiet',good:['nature','kayak','camping'],badges:['Local favorite'],
+ d:'Miles of protected shoreline, natural dunes and coastal wildlife, minutes from the historic district. Swim, kayak, walk the nature trails or camp.'},
+{id:'a-street',area:'lively',good:['surf','food','drive','music'],
+ d:'A relaxed, local stretch just south of the pier, with easy access and fewer crowds. Home to Beachcomber, for casual food, drinks and live music on the sand.'},
+{id:'vilano',area:['lively','quiet'],good:['pier','food'],
+ d:'Just north of downtown, with Old Florida character, wide sandy shores, a scenic fishing pier and waterfront dining. Browse the beachside shops or catch a sunrise.'},
+{id:'crescent',area:'quiet',good:['parking','drive'],
+ d:'Wide beaches, soft white sand and a relaxed, uncrowded feel south of St. Augustine. Made for swimming, beachcombing and long walks.'},
+{id:'fort-matanzas-beach',area:'quiet',good:['nature','kayak'],
+ d:'A more secluded beach on the southern end of Anastasia Island, near Fort Matanzas National Monument. Beachcombing, fishing, wildlife watching and boating, away from the crowds.'},
+{id:'guy-harvey-yoga',area:'quiet',good:[],nodir:1,
+ d:'Sand under your feet and the Atlantic as your backdrop. Sunrise beach yoga for all levels, from beginners to experienced yogis.'},
+{id:'salt-life',area:'eats',good:['food','music'],badges:['Best of St. Augustine winner'],
+ d:'Directly across from the St. Augustine Pier, with a rooftop bar, shaded patio and a saltwater aquarium featured on Tanked. Lunch and dinner daily, live music on the patio through the week.'},
+{id:'beachcomber',area:'eats',good:['food','music'],
+ d:'Right on A Street Beach: casual food, drinks and live music on the sand.'}]};
+</script>
+<script src="businesses.js"></script>
+<script src="category.js"></script>
+</body>
+</html>

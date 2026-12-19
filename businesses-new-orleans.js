@@ -1,0 +1,28 @@
+// New Orleans listings, from the Guest Insiders New Orleans directory (every one still marked "to verify").
+window.GIG_BUSINESSES=Object.assign(window.GIG_BUSINESSES||{},{
+'no-commanders-palace':{n:"Commander’s Palace",kind:"Restaurant",addr:"1403 Washington Ave",web:"https://www.commanderspalace.com/"},
+'no-arnauds':{n:"Arnaud’s",img:"no-arnauds",kind:"Restaurant",addr:"813 Bienville St",web:"https://www.arnaudsrestaurant.com/",cr:"Photo: arnaudsrestaurant.com"},
+'no-antoines':{n:"Antoine’s Restaurant",img:"no-antoines",kind:"Restaurant",addr:"713 St Louis St",web:"https://antoines.com/",cr:"Photo: antoines.com"},
+'no-brennans':{n:"Brennan’s",kind:"Restaurant",addr:"417 Royal St",web:"https://www.brennansneworleans.com/"},
+'no-dooky-chases':{n:"Dooky Chase’s Restaurant",img:"no-dooky-chases",kind:"Restaurant",addr:"2301 Orleans Ave",web:"https://www.dookychaserestaurants.com/",cr:"Photo: dookychaserestaurants.com"},
+'no-cochon':{n:"Cochon",img:"no-cochon",kind:"Restaurant",addr:"930 Tchoupitoulas St, Ste B",web:"https://cochonrestaurant.com/",cr:"Photo: cochonrestaurant.com"},
+'no-coops-place':{n:"Coop’s Place",kind:"Restaurant",addr:"1109 Decatur St",web:"https://www.coopsplace.net/"},
+'no-mothers-restaurant':{n:"Mother’s Restaurant",kind:"Restaurant",addr:"401 Poydras St",web:"https://mothersrestaurant.net/"},
+'no-acme-oyster-house':{n:"Acme Oyster House",kind:"Restaurant",addr:"724 Iberville St",web:"https://www.acmeoyster.com/"},
+'no-lafittes-blacksmith-shop':{n:"Lafitte’s Blacksmith Shop",kind:"Bar",addr:"941 Bourbon St",web:"http://www.lafittesblacksmithshop.com/"},
+'no-pat-obriens':{n:"Pat O’Brien’s",kind:"Bar",addr:"718 St Peter St",web:"https://patobriens.com/new-orleans/"},
+'no-napoleon-house':{n:"Napoleon House",img:"no-napoleon-house",kind:"Bar",addr:"500 Chartres St",web:"https://www.napoleonhouse.com/",cr:"Photo: napoleonhouse.com"},
+'no-old-absinthe-house':{n:"Old Absinthe House",kind:"Bar",addr:"240 Bourbon St",web:"https://www.ruebourbon.com/old-absinthe-house"},
+'no-jewel-of-the-south':{n:"Jewel of the South",img:"no-jewel-of-the-south",kind:"Bar",addr:"1026 St Louis St",web:"https://www.jewelnola.com/",cr:"Photo: jewelnola.com"},
+'no-cafe-du-monde':{n:"Café Du Monde",kind:"Coffee shop",addr:"800 Decatur St",web:"https://shop.cafedumonde.com/"},
+'no-cafe-beignet':{n:"Café Beignet",img:"no-cafe-beignet",kind:"Coffee shop",addr:"334 Royal St",web:"https://www.cafebeignet.com/",cr:"Photo: cafebeignet.com"},
+'no-french-truck-coffee':{n:"French Truck Coffee",kind:"Coffee shop",addr:"217 Chartres St",web:"https://www.frenchtruckcoffee.com/"},
+'no-mammoth-espresso':{n:"Mammoth Espresso",kind:"Coffee shop",addr:"821 Baronne St",web:"https://mammothcoffee.co/"},
+'no-steamboat-natchez':{n:"Steamboat Natchez",img:"no-steamboat-natchez",kind:"Watersports",addr:"400 Toulouse St",web:"https://www.steamboatnatchez.com/",cr:"Photo: steamboatnatchez.com"},
+'no-creole-queen':{n:"Paddlewheeler Creole Queen",kind:"Watersports",addr:"1 Poydras St",web:"https://www.creolequeen.com/"},
+'no-aunt-sallys':{n:"Aunt Sally’s Creole Pralines",kind:"Gift shop",addr:"810 Decatur St",web:"https://auntsallys.com/"},
+'no-southern-candymakers':{n:"Southern Candymakers",kind:"Gift shop",addr:"334 Decatur St",web:"https://southerncandymakers.com/"},
+'no-hove-parfumeur':{n:"Hové Parfumeur",kind:"Gift shop",addr:"434 Chartres St",web:"https://hoveparfumeur.com/"},
+'no-earthsavers':{n:"Earthsavers Spa + Store",kind:"Spa",addr:"5501 Magazine St",web:"https://earthsaversonline.com/"},
+'no-woodhouse-spa':{n:"Woodhouse Spa",img:"no-woodhouse-spa",kind:"Spa",addr:"4030 Canal St",web:"https://locations.woodhousespas.com/louisiana/new-orleans/4030-canal-st/",cr:"Photo: woodhousespas.com"}
+});

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All cities | Guest Insiders Guide</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Every Guest Insiders city, in Florida, Georgia, South Carolina and Louisiana.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="All cities | Guest Insiders Guide">
+<meta property="og:description" content="Every Guest Insiders city, in Florida, Georgia, South Carolina and Louisiana.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/city-st-pete.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/cities">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/cities">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="global.css">
+</head>
+<body data-city="">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Guest Insiders Guide home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">Choose a city <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="cities.html" aria-current="page">All cities</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="st-augustine.html">St. Augustine guide</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <a class="btn adv" href="advertise.html">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <a href="cities.html">All cities</a>
+  <a href="experiences.html">Experiences</a>
+  <a href="st-augustine.html">St. Augustine guide</a>
+  <a href="index.html#about">About Guest Insiders</a>
+  <a class="btn" href="advertise.html">Advertise with us</a>
+</div>
+
+<style>.hero{min-height:min(52vh,460px)}</style>
+<main>
+<section class="hero">
+  <img src="images/city-st-pete.jpg" alt="The St. Pete Pier walkway stretching out over Tampa Bay" fetchpriority="high">
+  <div class="in">
+    <span class="kicker">All cities</span>
+    <h1>Every Guest Insiders city</h1>
+    <p>Pick a city to open its guide. Each one has its own local listings, chosen and checked the same way.</p>
+  </div>
+  <span class="credit">Photo: Myotus, CC0</span>
+</section>
+
+<section class="band">
+  <div class="wrap" id="byState"></div>
+</section>
+
+<section class="band sand" id="next">
+  <div class="wrap formwrap">
+    <div>
+      <h2>Your city next?</h2>
+      <p class="lede">Hotel, attraction or local business in a city we don’t cover yet? Tell us where you are and we’ll talk it through.</p>
+      <div class="contact-list"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><a href="tel:+19043475955">904-347-5955</a></div>
+    </div>
+    <form class="gform" id="nextForm" novalidate name="suggest-a-city" method="POST">
+      <input type="hidden" name="form-name" value="suggest-a-city"><input type="hidden" name="_subject" value="City suggestion from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <label for="nn">Your name<input id="nn" name="name" autocomplete="name"></label>
+      <label for="nb">Business or hotel<input id="nb" name="business" autocomplete="organization"></label>
+      <label for="nc">City and state<input id="nc" name="city"></label>
+      <label for="ne">Email<input id="ne" name="email" type="email" autocomplete="email" aria-describedby="neErr"></label>
+      <span class="err" id="neErr" hidden>Please enter a valid email address.</span>
+      <button class="btn" type="submit">Send</button>
+      <p class="ok" id="nOk" hidden role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="credits">
+  <div class="wrap">
+    <h2 style="font-size:30px">Photo credits</h2>
+    <p class="lede">City photos on these pages come from Unsplash, under the Unsplash License, and from Wikimedia Commons. They were resized and cropped for the web and are otherwise unchanged. The St. Augustine guide uses Guest Insiders’ own photos.</p>
+    <table class="credits">
+      <thead><tr><th>Used for</th><th>Author</th><th>License</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>St. Pete (St. Pete Pier)</td><td>Myotus</td><td>CC0</td><td>Wikimedia Commons</td></tr>
+        <tr><td>Key West (Southernmost Point)</td><td>Zoshua Colah</td><td>Unsplash License</td><td>Unsplash</td></tr>
+        <tr><td>Clearwater (lifeguard tower at sunset)</td><td>Ken Cheung</td><td>Unsplash License</td><td>Unsplash</td></tr>
+        <tr><td>New Orleans (French Quarter balconies)</td><td>Stella He</td><td>Unsplash License</td><td>Unsplash</td></tr>
+        <tr><td>Jax Beach (Jacksonville Beach Pier at sunrise)</td><td>Kaitlynn Sorondo</td><td>Unsplash License</td><td>Unsplash</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="index.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Local insider guides, curated by hospitality professionals and local residents. Over 20 years in Florida hospitality.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Cities</h4><ul id="footCities"></ul></div>
+      <div><h4>Work with us</h4><ul>
+        <li><a href="advertise.html">Advertise</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html#next">Bring us to your city</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li>
+        <li><a href="cities.html#credits">Photo credits</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+document.getElementById('footCities').innerHTML=GIG_CITIES.map(c=>`<li><a href="${GIG_CITY_URL(c)}">${c.n}${GIG_OPEN(c)?'':' <small style="opacity:.7">(soon)</small>'}</a></li>`).join('');
+</script>
+<script>
+{
+const $=s=>document.querySelector(s),C=GIG_CITIES;
+const card=c=>{const live=GIG_OPEN(c);
+  const bg=c.img?`<img src="images/${c.img}.jpg" alt="" loading="lazy">`:`<span class="mark" aria-hidden="true">${c.ab}</span>`;
+  return `<a class="cc${c.img?'':' type '+c.ab}" href="${GIG_CITY_URL(c)}">${bg}<span class="st${live?' live':''}">${GIG_LABEL(c)}</span>${c.area?`<span class="area">${c.area}</span>`:''}<div class="tx"><h3>${c.n}</h3><p>${c.tag}</p></div></a>`};
+$('#byState').innerHTML=[...new Set(C.map(c=>c.st))].map(s=>{const L=C.filter(c=>c.st===s);
+  return `<h2 class="state-h">${s} <small>${L.length} ${L.length===1?'city':'cities'}</small></h2><div class="cgrid">${L.map(card).join('')}</div>`}).join('').replace('<h2 class="state-h"','<h2 class="state-h" style="margin-top:0"');
+$('#nextForm').addEventListener('submit',e=>{e.preventDefault();const em=$('#ne'),ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+  $('#neErr').hidden=ok;em.setAttribute('aria-invalid',String(!ok));if(!ok){em.focus();return}
+  GIG_SEND(e.target,$('#nOk'),'Thanks! We got your city suggestion.')});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historic attractions in St. Augustine</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Historic attractions in St. Augustine: the Castillo de San Marcos, Flagler College, the Lightner Museum, the Lighthouse, the Alligator Farm and free things to do.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="Historic attractions in St. Augustine">
+<meta property="og:description" content="Historic attractions in St. Augustine: the Castillo de San Marcos, Flagler College, the Lightner Museum, the Lighthouse, the Alligator Farm and free things to do.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/at-hero.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/historic-attractions">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/historic-attractions">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="category.css">
+</head>
+<body data-city="st-augustine">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="st-augustine.html" aria-label="Guest Insiders Guide, St. Augustine home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">St. Augustine <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="st-augustine.html#eat">Eat &amp; drink</a>
+      <a href="st-augustine.html#do" aria-current="true">Things to do</a>
+      <a href="st-augustine.html#water">Beaches &amp; water</a>
+      <a href="st-augustine.html#plan">48 hours</a>
+      <a href="st-augustine.html#perks">Perks</a>
+    </nav>
+    <a class="btn adv" href="st-augustine.html#advertise">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <p class="city">Browsing <b>St. Augustine, FL</b> · <a href="cities.html">change city</a></p>
+  <a href="st-augustine.html#eat">Eat &amp; drink</a>
+  <a href="st-augustine.html#do">Things to do</a>
+  <a href="st-augustine.html#water">Beaches &amp; water</a>
+  <a href="st-augustine.html#plan">48 hours in St. Augustine</a>
+  <a href="st-augustine.html#perks">Guest perks</a>
+  <a class="btn" href="st-augustine.html#advertise">Advertise with us</a>
+</div>
+
+<main>
+<section class="hero">
+  <img src="images/at-hero.jpg" alt="Aerial view of the Castillo de San Marcos on Matanzas Bay" fetchpriority="high">
+  <div class="in">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="st-augustine.html">St. Augustine</a> / <a href="st-augustine.html#do">Things to do</a> / <span aria-current="page">Historic attractions</span></nav>
+    <h1>Iconic landmarks &amp; attractions</h1>
+    <p>A 350-year-old fort, Gilded Age hotels, a lighthouse you can climb and alligators by the hundred. Twelve ways to bring the nation’s oldest city to life.</p>
+  </div>
+</section>
+
+<nav class="sibs" aria-label="Things to do categories">
+  <div class="wrap">
+    <a href="historic-attractions.html" aria-current="page">Historic attractions</a>
+    <a href="st-george-street.html">St. George Street</a>
+    <a href="shopping-and-galleries.html">Shopping &amp; galleries</a>
+    <a href="https://tourpass.com/st-augustine/max/">Tours</a>
+  </div>
+</nav>
+
+<section class="band tl">
+  <div class="wrap">
+    <div class="tl-head">
+      <div>
+        <h2>450 years in a long weekend</h2>
+        <p class="lede">Tap a year to jump to the place where that chapter still stands.</p>
+      </div>
+      <figure class="tl-art"><img src="images/castillo-illustration.jpg" alt="Hand-drawn illustration of the Castillo de San Marcos, with a schooner sailing past on the bay" width="1000" height="992" loading="lazy"></figure>
+    </div>
+    <div class="tline" id="timeline"></div>
+  </div>
+</section>
+
+<section class="band" id="list" style="padding-top:44px">
+  <div class="wrap">
+    <h2>What do you want to explore?</h2>
+    <div class="areas" id="areas" role="group" aria-label="Filter by type"></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter attractions"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="list" id="spots"></div>
+
+    <a class="partner" href="https://tourpass.com/st-augustine/max/" style="text-decoration:none;color:inherit">
+      <div><small>Featured partner</small><h3>See more with one TourPass</h3><p>Over 30 St. Augustine tours · skip-the-line access · instant mobile pass</p></div>
+      <span class="btn">Browse tours</span>
+    </a>
+
+    <div class="own">
+      <div><h3>Run an attraction or tour?</h3><p>Listings are curated and open to selected businesses. Ask us about a spot on this page.</p></div>
+      <a class="btn" href="st-augustine.html#advertise">Get listed</a>
+    </div>
+  </div>
+</section>
+
+<section class="band tip" id="free">
+  <div class="wrap">
+    <h2>Free things to do</h2>
+    <p class="lede">Some of the best experiences here cost nothing: centuries-old streets, hidden courtyards, a sunset over the bayfront, live music drifting down an alley. The city was practically made for wandering.</p>
+    <div class="freegrid">
+      <div><img src="images/free-seawall.jpg" alt="" loading="lazy"><b>Castillo seawall</b></div>
+      <div><img src="images/free-bridge.jpg" alt="" loading="lazy"><b>The Bridge of Lions</b></div>
+      <a class="free-l" href="https://dosafl.com/parish/cathedral-basilica-of-st-augustine/"><img src="images/free-cathedral.jpg" alt="" loading="lazy"><b>Cathedral Basilica of St. Augustine</b></a>
+      <div><img src="images/free-plaza.jpg" alt="" loading="lazy"><b>Plaza de la Constitución</b></div>
+      <div><img src="images/free-aviles.jpg" alt="" loading="lazy"><b>Aviles Street</b></div>
+      <a class="free-l" href="st-george-street.html"><img src="images/free-downtown.jpg" alt="" loading="lazy"><b>Historic downtown</b></a>
+      <a class="free-l" href="https://www.vilanobeachfl.com/"><img src="images/free-vilano.jpg" alt="" loading="lazy"><b>Vilano Beach</b></a>
+      <div><img src="images/free-fort-mose.jpg" alt="" loading="lazy"><b>Fort Mose Historic Park</b></div>
+      <a class="free-l" href="https://www.thecolonialoakmusicpark.com/"><img src="images/free-oak-music.jpg" alt="" loading="lazy"><b>Free music at Colonial Oak</b></a>
+      <a class="free-l" href="beaches.html"><img src="images/free-beaches.jpg" alt="" loading="lazy"><b>Public beaches</b></a>
+      <a class="free-l" href="#spot-memorial-presbyterian"><img src="images/memorial-presbyterian.jpg" alt="" loading="lazy"><b>Memorial Presbyterian Church</b></a>
+      <a class="free-l" href="#spot-flagler-college"><img src="images/flagler-college.jpg" alt="" loading="lazy"><b>Flagler College</b></a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Keep exploring</h2>
+    <div class="grid" style="margin-top:26px">
+      <a class="card do" href="st-george-street.html"><div class="art"><img src="images/st-george-street.jpg" alt="" loading="lazy"><small>Things to do</small></div><div class="tx"><h3>St. George Street</h3><p>Walk it block by block, start to finish.</p><span class="go">Open the guide →</span></div></a>
+      <a class="card eat" href="historic-dining.html"><div class="art"><img src="images/historic-dining.jpg" alt="" loading="lazy"><small>Eat &amp; drink</small></div><div class="tx"><h3>Historic dining</h3><p>Lunch inside the history you just toured.</p><span class="go">Open the guide →</span></div></a>
+      <a class="card water" href="on-the-water.html"><div class="art"><img src="images/on-the-water.jpg" alt="" loading="lazy"><small>Beaches &amp; water</small></div><div class="tx"><h3>On the water</h3><p>See the fort from the bay.</p><span class="go">Open the guide →</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="st-augustine.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Written by the people who live and work in St. Augustine.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Eat &amp; drink</h4><ul>
+        <li><a href="waterfront-dining.html">Waterfront dining</a></li>
+        <li><a href="historic-dining.html">Historic dining</a></li>
+        <li><a href="breakfast-and-lunch.html">Breakfast &amp; lunch</a></li>
+        <li><a href="coffee-and-bakeries.html">Coffee &amp; bakeries</a></li>
+        <li><a href="pubs-and-taverns.html">Pubs &amp; taverns</a></li></ul></div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="historic-attractions.html">Attractions</a></li>
+        <li><a href="st-george-street.html">St. George Street</a></li>
+        <li><a href="shopping-and-galleries.html">Shopping</a></li>
+        <li><a href="beaches.html">Beaches</a></li>
+        <li><a href="on-the-water.html">On the water</a></li>
+        <li><a href="experiences.html">Experiences</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="st-augustine.html#advertise">Advertise</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html">All cities</a></li>
+
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+window.PAGE={
+noun:['attraction','attractions'],
+areas:{all:['Everything','flagler-college'],spanish:['Spanish colonial','at-hero'],gilded:['Gilded Age','lightner'],museums:['Museums & homes','oldest-house'],wild:['Wildlife & family','marineland']},
+goods:{living:'Living history',cannon:'Cannon firings',views:'Climb for a view',stgeorge:'On St. George Street',sacred:'Churches & sacred sites',island:'Anastasia Island',walkin:'No reservation needed'},
+timeline:[['1565','The city is founded','mission'],['1600s','Spanish build a coquina fort','castillo'],['1716','First in the tax records','schoolhouse'],['1888','Hotel Ponce de Leon opens','flagler-college'],['1890','Flagler dedicates a church','memorial-presbyterian'],['1938','An oceanfront park opens','marineland'],['1948','Otto Lightner opens his museum','lightner']],
+items:[
+{id:'castillo',area:'spanish',good:['living','cannon'],badges:['Oldest masonry fort in the continental U.S.'],
+ d:'On the waterfront for more than 350 years, built by the Spanish from coquina stone. Explore the bastions and gun deck, take in sweeping views of Matanzas Bay, and catch living-history programs and cannon firings.'},
+{id:'lightner',area:['gilded','museums'],good:[],
+ d:'The former Hotel Alcazar, founded as a museum in 1948 by publisher Otto C. Lightner. Spanish Renaissance Revival architecture, the historic pool and a huge collection of 19th-century and Gilded Age fine and decorative art.'},
+{id:'flagler-college',area:'gilded',good:[],
+ d:'Henry Flagler’s grand Hotel Ponce de Leon, opened in 1888. Tour the Spanish Renaissance architecture, the grand rotunda, Tiffany stained glass and beautifully preserved Gilded Age interiors.'},
+{id:'lighthouse',area:'museums',good:['views','island'],badges:['219 steps to the top'],
+ d:'The black-and-white striped tower on Anastasia Island is still an active beacon. Climb for Atlantic views, then explore centuries of coastal and seafaring history in the maritime museum.'},
+{id:'colonial-quarter',area:'spanish',good:['living','cannon','views','stgeorge'],
+ d:'See how the city’s residents lived, worked and played while defending against attack. Watch the blacksmith, cover your ears for a live cannon demonstration, visit a 270-year-old home and climb the watchtower to look for ships.'},
+{id:'memorial-presbyterian',area:'gilded',good:['sacred'],
+ d:'Dedicated in 1890 by Henry Flagler in memory of his daughter and inspired by St. Mark’s Basilica in Venice. A copper dome, intricate stained glass and ornate interiors.'},
+{id:'mission',area:'spanish',good:['sacred'],
+ d:'Commemorates the founding of St. Augustine in 1565 and the earliest enduring Spanish Catholic mission in what is now the continental U.S. Still an active place of worship and pilgrimage, known for its Great Cross.'},
+{id:'fountain',area:['spanish','museums'],good:[],
+ d:'An active archaeological site where evidence places the earliest Spanish settlement of St. Augustine. Exhibits on Native American and Spanish colonial history, and the legendary spring itself.'},
+{id:'oldest-house',area:['museums','spanish'],good:['living','walkin'],
+ d:'Tour the González-Alvarez House, stroll the ornamental gardens and explore several museums and galleries. Tours begin every half hour.'},
+{id:'schoolhouse',area:['museums','spanish'],good:['stgeorge','walkin'],
+ d:'Step inside the historic classroom and living quarters to see what school was like in early St. Augustine. Self-guided tours all day.'},
+{id:'marineland',area:'wild',good:[],badges:['Since 1938'],
+ d:'A historic oceanfront attraction best known for dolphin encounters, combining hands-on experiences with marine education, research and conservation.'},
+{id:'alligator-farm',area:'wild',good:['island'],
+ d:'A favorite wildlife experience with alligators, crocodiles and animals from around the world. Learn about conservation, then add some adventure on the aerial zip-line course.'}]};
+</script>
+<script src="businesses.js"></script>
+<script src="category.js"></script>
+</body>
+</html>

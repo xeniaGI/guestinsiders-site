@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historic dining in St. Augustine</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Thirteen historic restaurants in St. Augustine: Gilded Age hotels, an 1880s gristmill, a 1927 ice plant and family traditions dating to 1900.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="Historic dining in St. Augustine">
+<meta property="og:description" content="Thirteen historic restaurants in St. Augustine: Gilded Age hotels, an 1880s gristmill, a 1927 ice plant and family traditions dating to 1900.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/hd-hero-alcazar-pool.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/historic-dining">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/historic-dining">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="category.css">
+</head>
+<body data-city="st-augustine">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="st-augustine.html" aria-label="Guest Insiders Guide, St. Augustine home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">St. Augustine <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="st-augustine.html#eat" aria-current="true">Eat &amp; drink</a>
+      <a href="st-augustine.html#do">Things to do</a>
+      <a href="st-augustine.html#water">Beaches &amp; water</a>
+      <a href="st-augustine.html#plan">48 hours</a>
+      <a href="st-augustine.html#perks">Perks</a>
+    </nav>
+    <a class="btn adv" href="st-augustine.html#advertise">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <p class="city">Browsing <b>St. Augustine, FL</b> · <a href="cities.html">change city</a></p>
+  <a href="st-augustine.html#eat">Eat &amp; drink</a>
+  <a href="st-augustine.html#do">Things to do</a>
+  <a href="st-augustine.html#water">Beaches &amp; water</a>
+  <a href="st-augustine.html#plan">48 hours in St. Augustine</a>
+  <a href="st-augustine.html#perks">Guest perks</a>
+  <a class="btn" href="st-augustine.html#advertise">Advertise with us</a>
+</div>
+
+<main>
+<section class="hero">
+  <img src="images/hd-hero-alcazar-pool.jpg" alt="Black and white photo of the Alcazar Hotel's grand indoor pool, now Café Alcazar" fetchpriority="high">
+  <div class="in">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="st-augustine.html">St. Augustine</a> / <a href="st-augustine.html#eat">Eat &amp; drink</a> / <span aria-current="page">Historic dining</span></nav>
+    <h1>Historic dining</h1>
+    <p>Eat where the story happened. Thirteen restaurants in gristmills, Gilded Age hotels, an ice plant and family homes, most within a few walkable blocks.</p>
+  </div>
+  <span class="cap">Flagler’s Alcazar Hotel pool, now Café Alcazar</span>
+</section>
+
+<nav class="sibs" aria-label="Eat and drink categories">
+  <div class="wrap">
+    <a href="waterfront-dining.html">Waterfront dining</a>
+    <a href="historic-dining.html" aria-current="page">Historic dining</a>
+    <a href="breakfast-and-lunch.html">Breakfast &amp; lunch</a>
+    <a href="coffee-and-bakeries.html">Coffee &amp; bakeries</a>
+    <a href="pubs-and-taverns.html">Pubs &amp; taverns</a>
+  </div>
+</nav>
+
+<section class="band tl">
+  <div class="wrap">
+    <h2>A century of tables</h2>
+    <p class="lede">Tap a year to jump to the restaurant that carries that story today.</p>
+    <div class="tline" id="timeline"></div>
+  </div>
+</section>
+
+<section class="band" id="list" style="padding-top:44px">
+  <div class="wrap">
+    <h2>Pick your setting</h2>
+    <div class="areas" id="areas" role="group" aria-label="Filter by setting"></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter restaurants"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="list" id="spots"></div>
+
+    <div class="own">
+      <div><h3>Run a historic restaurant?</h3><p>The printed Historic Dining Guide features only 13 restaurants. Ask us about the next edition.</p></div>
+      <a class="btn" href="st-augustine.html#advertise">Ask about the guide</a>
+    </div>
+  </div>
+</section>
+
+<section class="band sand" id="guide-download">
+  <style>
+  .dl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+  .dl .pages{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .dl .pages a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgb(10 20 38/.18);background:#fff}
+  .dl .pages img{display:block;width:100%;height:auto}
+  .dl .pages small{display:block;padding:8px 10px;font-size:13px;font-weight:700;color:#172338}
+  .dl .acts{display:flex;flex-wrap:wrap;gap:12px}
+  .dl .acts .btn{margin-top:22px}
+  .dl ul{margin:16px 0 0;padding-left:20px;color:var(--soft)}
+  @media(max-width:800px){.dl{grid-template-columns:1fr}}
+  </style>
+  <div class="wrap dl">
+    <div class="pages">
+      <a href="images/hd-guide-cover.jpg" target="_blank" rel="noopener"><img src="images/hd-guide-cover.jpg" alt="Cover of the Saint Augustine Historic Dining Guide brochure, with St. George Street under its flags" width="1200" height="933" loading="lazy"><small>Cover</small></a>
+      <a href="images/hd-guide-inside.jpg" target="_blank" rel="noopener"><img src="images/hd-guide-inside.jpg" alt="Inside of the brochure: 19 numbered places in four groups and a walking map of the historic district" width="1200" height="933" loading="lazy"><small>Inside and walking map</small></a>
+    </div>
+    <div>
+      <h2>Take the guide with you</h2>
+      <p class="lede">Our printed Saint Augustine Historic Dining Guide, ready to save to your phone or print at home.</p>
+      <ul>
+        <li>Historic dining rooms, waterfront tables, taverns and sweet stops: 19 places in all</li>
+        <li>A walking map of the historic district with each stop numbered</li>
+      </ul>
+      <div class="acts">
+        <a class="btn" href="downloads/st-augustine-historic-dining-guide.pdf" download>Download the guide (PDF)</a>
+        <a class="btn ghost" href="downloads/st-augustine-historic-dining-guide.pdf" target="_blank" rel="noopener">Open it</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band tip">
+  <div class="wrap tipin">
+    <img src="images/st-george-street.jpg" alt="Visitors outside a shop on St. George Street" loading="lazy">
+    <div>
+      <h2>Insider tip: <i>park once</i></h2>
+      <p class="lede">Unlike many historic cities, St. Augustine’s dining district is remarkably walkable. Park once and spend the evening exploring landmarks, courtyards, rooftop bars and restaurants, all within a few blocks.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Keep exploring</h2>
+    <div class="grid" style="margin-top:26px">
+      <a class="card eat" href="waterfront-dining.html"><div class="art"><img src="images/waterfront-dining.jpg" alt="" loading="lazy"><small>Eat &amp; drink</small></div><div class="tx"><h3>Waterfront dining</h3><p>Ten places where every table comes with a view.</p><span class="go">Open the guide →</span></div></a>
+      <a class="card eat" href="coffee-and-bakeries.html"><div class="art"><img src="images/coffee-bakeries.jpg" alt="" loading="lazy"><small>Eat &amp; drink</small></div><div class="tx"><h3>Coffee &amp; bakeries</h3><p>Espresso, pastries and a quiet seat between sights.</p><span class="go">Open the guide →</span></div></a>
+      <a class="card do" href="historic-attractions.html"><div class="art"><img src="images/attractions.jpg" alt="" loading="lazy"><small>Things to do</small></div><div class="tx"><h3>Historic attractions</h3><p>The Castillo, the Lightner Museum, the Lighthouse and more.</p><span class="go">Open the guide →</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="st-augustine.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Written by the people who live and work in St. Augustine.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Eat &amp; drink</h4><ul>
+        <li><a href="waterfront-dining.html">Waterfront dining</a></li>
+        <li><a href="historic-dining.html">Historic dining</a></li>
+        <li><a href="breakfast-and-lunch.html">Breakfast &amp; lunch</a></li>
+        <li><a href="coffee-and-bakeries.html">Coffee &amp; bakeries</a></li>
+        <li><a href="pubs-and-taverns.html">Pubs &amp; taverns</a></li></ul></div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="historic-attractions.html">Attractions</a></li>
+        <li><a href="st-george-street.html">St. George Street</a></li>
+        <li><a href="shopping-and-galleries.html">Shopping</a></li>
+        <li><a href="beaches.html">Beaches</a></li>
+        <li><a href="on-the-water.html">On the water</a></li>
+        <li><a href="experiences.html">Experiences</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="st-augustine.html#advertise">Advertise</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html">All cities</a></li>
+
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+window.PAGE={
+areas:{all:['All settings','columbia'],old:['Old City streets','spanish-bakery'],bay:['On the bayfront','casa-reina'],hotel:['Flagler’s grand hotels','cordova-chophouse'],out:['Beyond downtown','iceplant']},
+goods:{gilded:'Gilded Age',fine:'Fine dining',courtyard:'Courtyard',rooftop:'Rooftop',music:'Live music',cocktails:'Cocktails',seafood:'Seafood',book:'Book ahead'},
+timeline:[['1880s','Gristmill built above St. George Street','milltop'],['1888','Casa Monica opens with three guests','cordova'],['1900','The Usina family starts serving local seafood','aunt-kates'],['1905','A Florida family tradition begins in Tampa','columbia'],['1927','Ice plant built to supply the shrimp boats','iceplant'],['1995','Harry’s opens in a historic bayfront building','harrys']],
+items:[
+{id:'columbia',area:'old',good:['book','cocktails'],badges:['Book ahead','Florida tradition'],note:'Same family since 1905, five generations now. Try the 1905 Salad.',
+ d:'Named one of Florida’s top restaurants since 1967. Award-winning Spanish and Cuban cuisine in dining rooms decorated with hundreds of hand-painted tiles, artwork and a Spanish-style fountain, right on St. George Street.'},
+{id:'aunt-kates',area:'out',good:['seafood','cocktails'],note:'Began serving local seafood in 1900 after an unexpected visit from Henry Flagler.',
+ d:'On the Tolomato River with sunset views, local seafood and cocktails. The Usina family tradition continues today as Aunt Kate’s.'},
+{id:'cordova',area:'hotel',good:['gilded','fine','cocktails'],note:'Opened in 1888 with three guests. Later the county courthouse.',
+ d:'Inside the 1888 Grand Bohemian Casa Monica, once Flagler’s Cordova Hotel. Refined coastal cuisine and a full bar surrounded by Moorish-inspired architecture.'},
+{id:'spanish-bakery',area:'old',good:['courtyard'],note:'The bakery that stops when it stops.',
+ d:'Beneath a historic cedar tree just off St. George Street: fresh-baked bread, empanadas, soups and old Florida recipes in a relaxed garden.'},
+{id:'collage',area:'old',good:['fine','book'],badges:['Book ahead'],note:'One of the city’s most romantic tables.',
+ d:'Often named among Florida’s top restaurants. Global cuisine, fresh local seafood and premium steaks in an intimate room on charming Hypolita Street.'},
+{id:'iceplant',area:'out',good:['cocktails'],note:'The bar with the ice crane.',
+ d:'A restored 1927 ice plant that keeps its industrial character, including the overhead bridge crane once used to move blocks of ice to the shrimp boats. Farm-to-table food and craft cocktails.'},
+{id:'cafe-alcazar',area:'hotel',good:['gilded'],note:'The pool that became a restaurant.',
+ d:'Dine in the former Alcazar Hotel, in the space that was once Henry Flagler’s magnificent indoor swimming pool. One of the most unusual restaurant settings in Florida.'},
+{id:'casa-reina',area:'bay',good:['rooftop','cocktails'],note:'Built as the Hamblen family home more than 120 years ago.',
+ d:'Everyone is welcome at the queen’s table. Mexican-inspired cuisine with rooftop views over the Plaza de la Constitución and the Bridge of Lions.'},
+{id:'harrys',area:'bay',good:['courtyard','music','cocktails','seafood'],note:'Housed in a historic bayfront building.',
+ d:'Steps from the Plaza and serving St. Augustine since 1995. New Orleans-inspired Cajun and Creole cooking, cocktails and live music in one of downtown’s liveliest courtyards.'},
+{id:'drunken-horse',area:'old',good:['courtyard','cocktails'],
+ d:'An intimate French-inspired wine bar in a charming historic property on Charlotte Street, with European cuisine and a romantic courtyard.'},
+{id:'forgotten-tonic',area:'old',good:['courtyard','cocktails'],
+ d:'On one of America’s oldest streets. Known for its lush courtyard, craft cocktails and creative coastal cuisine in a beautifully restored setting.'},
+{id:'meehans',area:'bay',good:['cocktails','seafood'],
+ d:'Overlooking Matanzas Bay. Classic Irish hospitality with fresh local seafood: a pint on the waterfront, oysters upstairs or the outdoor courtyard.'},
+{id:'milltop',area:'old',good:['music'],badges:['Live music daily'],note:'Built as a gristmill in the 1880s, a tavern and music venue since the 1950s.',
+ d:'A lively listening room in an open-air, treehouse-style setting above St. George Street. House-made pub fare, craft cocktails and live local music.'}]};
+</script>
+<script src="businesses.js"></script>
+<script src="category.js"></script>
+</body>
+</html>
