@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Guest Insiders Guide">
 <meta property="og:title" content="St. Augustine insider guide | Guest Insiders Guide">
 <meta property="og:description" content="Where locals eat, explore and spend the day in St. Augustine: waterfront and historic dining, attractions, St. George Street, beaches, time on the water and a 48-hour plan.">
-<meta property="og:image" content="https://guestinsidersguide.com/images/hero-bay-lights.jpg">
+<meta property="og:image" content="https://guestinsidersguide.com/images/sa-hero-4.jpg">
 <meta property="og:url" content="https://guestinsidersguide.com/st-augustine">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://guestinsidersguide.com/st-augustine">
@@ -110,6 +110,18 @@ form.join small{color:#5b667c;font-size:13px}
 .mrow.soon{border-style:dashed;color:var(--soft)}
 .mrow.soon em{background:transparent;color:var(--soft);box-shadow:inset 0 0 0 1px var(--line)}
 @media(max-width:760px){.mk{grid-template-columns:minmax(0,1fr)}#globe{max-width:340px;margin:0 auto}}
+/* rotating hero */
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease,transform 7s ease-out;transform:scale(1.04)}
+.slides img.on{opacity:1;transform:scale(1)}
+.sctl{position:absolute;left:max(5vw,16px);bottom:14px;z-index:2;display:flex;align-items:center;gap:6px}
+#sDots{display:flex;flex-wrap:wrap}
+.sctl button{border:0;background:none;color:#fff;cursor:pointer;padding:0}
+.sctl .dot{width:28px;height:28px;display:grid;place-items:center}
+.sctl .dot::before{content:"";width:9px;height:9px;border-radius:50%;background:rgb(255 255 255/.45);transition:background .2s,transform .2s}
+.sctl .dot[aria-current=true]::before{background:#fff;transform:scale(1.3)}
+.sctl #sPause{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgb(14 28 51/.55);margin-right:6px}
+@media(max-width:700px){.sctl{left:auto;right:12px;bottom:auto;top:78px}.sctl .dot{display:none}.hero .credit{bottom:auto;top:88px;right:60px}}
 </style>
 </head>
 <body data-city="st-augustine">
@@ -149,7 +161,7 @@ form.join small{color:#5b667c;font-size:13px}
 
 <main id="top">
 <section class="hero">
-  <img src="images/hero-bay-lights.jpg" alt="Tall ships lit with white lights on Matanzas Bay at dusk, St. Augustine" fetchpriority="high">
+  <div class="slides" id="slides" aria-roledescription="carousel" aria-label="Photos of St. Augustine"><img class="on" src="images/sa-hero-4.jpg" alt="Castillo de San Marcos watchtower at sunset over Matanzas Bay" fetchpriority="high"></div>
   <div class="in">
     <h1>St. Augustine, the way <i>locals</i> see it.</h1>
     <p>Restaurants, tours, beaches and hidden spots picked by the hospitality pros and longtime locals who live here.</p>
@@ -160,7 +172,11 @@ form.join small{color:#5b667c;font-size:13px}
     </form>
     <div class="chips" id="chips"></div>
   </div>
-  <span class="credit">Matanzas Bay at dusk</span>
+  <div class="sctl" id="sctl">
+    <button type="button" id="sPause" aria-label="Pause slideshow"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path id="sIcon" d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/></svg></button>
+    <span id="sDots"></span>
+  </div>
+  <span class="credit" id="sCap">Castillo de San Marcos at sunset</span>
 </section>
 
 <div class="season">
@@ -361,6 +377,46 @@ $('#joinForm').addEventListener('submit',e=>{
   if(!ok){em.focus();return}
   const n=$('#jn').value.trim();GIG_SEND(e.target,$('#joinOk'),`Thanks${n?', '+n:''}! You’re on the insiders list.`);
 });
+
+// Hero slideshow. To change it, edit this list: photo file in images/, description, caption.
+// Use photos at least 1600 pixels wide so they stay sharp.
+const slides=[
+['sa-hero-4','Castillo de San Marcos watchtower at sunset over Matanzas Bay','Castillo de San Marcos at sunset'],
+['sa-hero-3','The Lightner Museum courtyard fountain glowing at night','The Lightner Museum at night'],
+['sa-hero-9','Palm trees in the Spanish Renaissance courtyard of Flagler College','Flagler College courtyard'],
+['sa-hero-5','Aerial view of boats in the marina beside downtown St. Augustine','The marina and downtown from above'],
+['sa-hero-2','A weathered wooden schoolhouse on a brick street in the old city','The old city’s brick streets'],
+['sa-hero-6','Shops and café umbrellas along a pedestrian lane in the old city','Strolling the old city'],
+['sa-hero-7','A platter of fresh oysters with glasses of rosé','Fresh local oysters'],
+['sa-hero-8','A boardwalk path through sea oats to the beach','Over the dunes to the beach']];
+const box=$('#slides'),cap=$('#sCap'),pb=$('#sPause'),icon=$('#sIcon');
+box.insertAdjacentHTML('beforeend',slides.slice(1).map(([f,a])=>`<img data-src="images/${f}.jpg" alt="${a}" decoding="async">`).join(''));
+const pics=[...box.querySelectorAll('img')];
+$('#sDots').innerHTML=slides.map((s,i)=>`<button type="button" class="dot" data-i="${i}" aria-label="Show photo ${i+1}: ${s[2]}"></button>`).join('');
+const dots=[...document.querySelectorAll('#sDots .dot')];
+let cur=0,timer=0,playing=!matchMedia("(prefers-reduced-motion:reduce)").matches;
+const load=p=>{if(p.dataset.src){p.src=p.dataset.src;p.removeAttribute('data-src')}};
+function show(i){
+  cur=(i+slides.length)%slides.length;
+  pics.forEach((p,k)=>{p.classList.toggle('on',k===cur);p.setAttribute('aria-hidden',String(k!==cur))});
+  dots.forEach((d,k)=>d.setAttribute('aria-current',String(k===cur)));
+  cap.textContent=slides[cur][2];
+  load(pics[cur]);load(pics[(cur+1)%pics.length]);
+}
+function play(on){
+  playing=on;clearInterval(timer);
+  if(on)timer=setInterval(()=>show(cur+1),6000);
+  pb.setAttribute('aria-label',on?'Pause slideshow':'Play slideshow');
+  icon.setAttribute('d',on?'M3 2h3v10H3zM8 2h3v10H8z':'M4 2l8 5-8 5z');
+}
+pb.addEventListener('click',()=>play(!playing));
+$('#sDots').addEventListener('click',e=>{const d=e.target.closest('.dot');if(d){show(+d.dataset.i);if(playing)play(true)}});
+// stop while someone is using the search or chips, and while the tab is hidden
+const hero=document.querySelector('.hero');
+hero.addEventListener('focusin',e=>{if(e.target.closest('.in')&&playing){clearInterval(timer)}});
+hero.addEventListener('focusout',e=>{if(e.target.closest('.in')&&playing)play(true)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else if(playing)play(true)});
+show(0);play(playing);
 
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const statObs=new IntersectionObserver(es=>{for(const en of es){if(!en.isIntersecting)continue;statObs.unobserve(en.target);if(still)continue;
