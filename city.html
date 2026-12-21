@@ -116,7 +116,7 @@
   <div class="wrap">
     <h2>Explore a live guide in the meantime</h2>
     <div class="cgrid" style="max-width:820px"><a class="cc" href="st-augustine.html"><img src="images/hero-bay-lights.jpg" alt="" loading="lazy"><span class="st live">Live guide</span><div class="tx"><h3>St. Augustine</h3><p>Florida · America’s oldest city</p></div></a>
-    <a class="cc type FL" href="cities.html"><span class="mark" aria-hidden="true">12</span><div class="tx"><h3>All cities</h3><p>See every Guest Insiders city</p></div></a></div>
+    <a class="cc type FL" href="cities.html"><span class="mark" aria-hidden="true">15</span><div class="tx"><h3>All cities</h3><p>See every Guest Insiders city</p></div></a></div>
   </div>
 </section>
 </main>
@@ -164,7 +164,7 @@ if(!c||GIG_OPEN(c)){location.replace(c?c.home:'cities.html')}else{
   $('#cCrumb').textContent=c.n;$('#cName').textContent=c.ctry?GIG_WHERE(c):`${c.n}, ${c.st}`;$('#cTag').textContent=c.tag+'. The local insider guide is on its way.';
   $('#mktBtn').firstChild.textContent=c.n+' ';
   $('#cHead').textContent=`What the ${c.n} guide will cover`;
-  $('#cLede').textContent=`The same easy guide as St. Augustine, with ${c.n} places chosen locally and checked before they go live.`+(c.area?` ${c.n} is one of three Tampa Bay guides, alongside ${GIG_CITIES.filter(x=>x.area===c.area&&x!==c).map(x=>x.n).join(' and ')}.`:'');
+  $('#cLede').textContent=`The same easy guide as St. Augustine, with ${c.n} places chosen locally.`+(c.area?` ${c.n} is one of three Tampa Bay guides, alongside ${GIG_CITIES.filter(x=>x.area===c.area&&x!==c).map(x=>x.n).join(' and ')}.`:'');
   if(c.first&&c.first.length){$('#cFirst').hidden=false;$('#cFirstLede').textContent=`The first ${c.first.length>1?'places':'place'} in the ${c.n} guide, listed before launch.`;
     const e=t=>String(t).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[m]);
     $('#cFirstList').innerHTML=c.first.map(b=>`<article class="fp">${b.img?`<div class="ph"><img src="images/${b.img}.jpg" alt="${e(b.alt||b.n)}" loading="lazy">${b.cr?`<small>${e(b.cr)}</small>`:''}</div>`:''}<div class="tx"><span class="k">${e(b.kind)}</span><h4>${e(b.n)}</h4><p>${e(b.d)}</p><p class="meta">${e(b.addr)}${b.phone?`<br><a href="tel:+1${b.phone.replace(/\D/g,'')}">${e(b.phone)}</a>`:''}</p><p class="acts"><a class="btn" href="${e(b.web)}" target="_blank" rel="noopener">Website</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.n+', '+b.addr)}" target="_blank" rel="noopener">Directions</a></p></div></article>`).join('')}

@@ -21,7 +21,7 @@ mk.addEventListener('click',e=>{e.stopPropagation();pop.hidden=!pop.hidden;mk.se
 pop.addEventListener('click',closePop);
 document.addEventListener('click',e=>{if(!e.target.closest('.mkt'))closePop()});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!sheet.hidden){setMenu(false);mb.focus()}if(!pop.hidden){closePop();mk.focus()}});
-matchMedia('(min-width:1121px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
+matchMedia('(min-width:1240px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
 // light / dark switch: follows the device until the visitor picks, then remembers it
 const root=document.documentElement,dark=matchMedia('(prefers-color-scheme: dark)');
 const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':dark.matches;

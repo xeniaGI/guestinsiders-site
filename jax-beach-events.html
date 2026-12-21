@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jacksonville events | Guest Insiders Guide</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Upcoming events: Concerts, comedy, markets and big games, from the Beaches to downtown Jacksonville.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="Jacksonville events | Guest Insiders Guide">
+<meta property="og:description" content="Upcoming events: Concerts, comedy, markets and big games, from the Beaches to downtown Jacksonville.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/jx-pier.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/jax-beach-events">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/jax-beach-events">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="events.css">
+</head>
+<body data-city="jax-beach">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="jax-beach.html" aria-label="Guest Insiders Guide, Jax Beach home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">Jax Beach <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="jax-beach-places.html#restaurants">Eat &amp; drink</a>
+      <a href="jax-beach-places.html">All places</a>
+      <a href="jax-beach-events.html" aria-current="page">Events</a>
+      <a href="jax-beach.html#area">Know the area</a>
+    </nav>
+    <a class="btn adv" href="advertise.html?city=jax-beach#inquire">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <p class="city">Browsing <b>Jax Beach, FL</b> · <a href="cities.html">change city</a></p>
+  <a href="jax-beach-places.html#restaurants">Eat &amp; drink</a>
+  <a href="jax-beach-places.html">All places</a>
+      <a href="jax-beach-events.html">Events</a>
+  <a href="jax-beach.html#area">Know the area</a>
+  <a class="btn" href="advertise.html?city=jax-beach#inquire">Advertise with us</a>
+</div>
+
+<main>
+<section class="hero" style="min-height:min(62vh,540px)">
+  <img src="images/jx-pier.jpg" alt="The Jacksonville Beach Pier at sunrise" fetchpriority="high">
+  <div class="in">
+    <nav aria-label="Breadcrumb" style="font-size:14px;color:#dfe5ef;margin-bottom:14px"><a href="jax-beach.html" style="color:#fff">Jax Beach</a> / <span aria-current="page">Events</span></nav>
+    <h1>What’s on in Jacksonville</h1>
+    <p>Concerts, comedy, markets and big games, from the Beaches to downtown Jacksonville.</p>
+    <div class="evpick" role="group" aria-label="Choose when">
+      <button type="button" data-quick="today" aria-pressed="false">Today</button>
+      <button type="button" data-quick="weekend" aria-pressed="false">This weekend</button>
+      <button type="button" data-quick="week" aria-pressed="false">Next 7 days</button>
+      <button type="button" data-quick="month" aria-pressed="false">Next 30 days</button>
+      <button type="button" data-quick="all" aria-pressed="true">All upcoming</button>
+    </div>
+  </div>
+  <span class="credit">Photo: Kaitlynn Sorondo, Unsplash</span>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>Worth planning a trip around</h2>
+    <p class="lede">The big dates coming up. Book rooms and tables early for these.</p>
+    <div class="big6" id="evBig"></div>
+  </div>
+</section>
+
+<section class="band" id="calendar">
+  <div class="wrap">
+    <h2>Every event</h2>
+    <div class="evbar">
+      <label for="evQ">Search<input id="evQ" type="search" placeholder="Band, venue or festival" autocomplete="off"></label>
+      <label for="evFrom">From<input id="evFrom" type="date"></label>
+      <label for="evTo">To<input id="evTo" type="date"></label>
+      <label for="evArea">Area<select id="evArea"><option value="">All areas</option></select></label>
+    </div>
+    <div class="kinds" id="evKinds" role="group" aria-label="Kind of event"></div>
+    <p class="count" id="evCount" aria-live="polite"></p>
+    <div id="evList"></div>
+    <div class="morewrap"><button class="btn" type="button" id="evMore" hidden>Show more</button></div>
+    <p class="src">Dates and prices come from <a href="https://www.visitjacksonville.com/events/">Visit Jacksonville</a> and were last updated <span id="evUpd"></span>. Plans change, so check the event’s own page before you go.</p>
+  </div>
+</section>
+
+<section class="band sand" id="season" hidden>
+  <div class="wrap">
+    <h2>Running all season</h2>
+    <p class="lede">Exhibits, tours and lights that last for weeks, so any day works.</p>
+    <div id="evSeason" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap panels">
+    <div class="panel"><img src="images/jx-the-lemon-bar.jpg" alt="" loading="lazy"><small>Before or after</small><h3>Find a place to eat</h3><p>Restaurants, breweries and beach bars across the three beach towns.</p><a class="btn" href="jax-beach-places.html#restaurants">Find a restaurant</a></div>
+    <div class="panel"><img src="images/jx-umbrellas.jpg" alt="" loading="lazy"><small>For local businesses</small><h3>Running an event?</h3><p>Put it in front of visitors and the concierges who send them.</p><a class="btn" href="advertise.html?city=jax-beach#inquire">Tell us about it</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="index.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Local insider guides, curated by hospitality professionals and local residents. Over 20 years in Florida hospitality.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Cities</h4><ul id="footCities"></ul></div>
+      <div><h4>Work with us</h4><ul>
+        <li><a href="advertise.html">Advertise</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html#next">Bring us to your city</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li>
+        <li><a href="cities.html#credits">Photo credits</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+document.getElementById('footCities').innerHTML=GIG_CITIES.map(c=>`<li><a href="${GIG_CITY_URL(c)}">${c.n}${GIG_OPEN(c)?'':' <small style="opacity:.7">(soon)</small>'}</a></li>`).join('');
+</script>
+<script src="events-jax-beach.js"></script>
+<script src="events.js"></script>
+</body>
+</html>

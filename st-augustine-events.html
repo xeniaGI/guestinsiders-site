@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Augustine events | Guest Insiders Guide</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Upcoming events in St. Augustine, Vilano Beach and Ponte Vedra: festivals, concerts, markets, theater and Nights of Lights.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="St. Augustine events | Guest Insiders Guide">
+<meta property="og:description" content="Upcoming events in St. Augustine, Vilano Beach and Ponte Vedra: festivals, concerts, markets, theater and Nights of Lights.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/hero-bay-lights.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/st-augustine-events">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/st-augustine-events">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="global.css">
+<link rel="stylesheet" href="events.css">
+</head>
+<body data-city="st-augustine">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="st-augustine.html" aria-label="Guest Insiders Guide, St. Augustine home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">St. Augustine <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="st-augustine.html#eat">Eat &amp; drink</a>
+      <a href="st-augustine.html#do">Things to do</a>
+      <a href="st-augustine.html#water">Beaches &amp; water</a>
+      <a href="st-augustine-events.html" aria-current="page">Events</a>
+      <a href="st-augustine-plan.html">Plan your trip</a>
+      <a href="st-augustine.html#perks">Perks</a>
+    </nav>
+    <a class="btn adv" href="advertise.html">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <p class="city">Browsing <b>St. Augustine, FL</b> · <a href="cities.html">change city</a></p>
+  <a href="st-augustine.html#eat">Eat &amp; drink</a>
+  <a href="st-augustine.html#do">Things to do</a>
+  <a href="st-augustine.html#water">Beaches &amp; water</a>
+  <a href="st-augustine-events.html">Events</a>
+  <a href="st-augustine-plan.html">Plan your trip</a>
+  <a href="st-augustine.html#perks">Guest perks</a>
+  <a class="btn" href="advertise.html">Advertise with us</a>
+</div>
+
+<main>
+<section class="hero" style="min-height:min(62vh,540px)">
+  <img src="images/hero-bay-lights.jpg" alt="A schooner strung with lights in front of the lit-up St. Augustine bayfront at dusk" fetchpriority="high">
+  <div class="in">
+    <nav aria-label="Breadcrumb" style="font-size:14px;color:#dfe5ef;margin-bottom:14px"><a href="st-augustine.html" style="color:#fff">St. Augustine</a> / <span aria-current="page">Events</span></nav>
+    <h1>What’s on in St. Augustine</h1>
+    <p>Festivals, concerts, markets and holiday lights in St. Augustine, Vilano Beach and Ponte Vedra.</p>
+    <div class="evpick" role="group" aria-label="Choose when">
+      <button type="button" data-quick="today" aria-pressed="false">Today</button>
+      <button type="button" data-quick="weekend" aria-pressed="false">This weekend</button>
+      <button type="button" data-quick="week" aria-pressed="false">Next 7 days</button>
+      <button type="button" data-quick="month" aria-pressed="false">Next 30 days</button>
+      <button type="button" data-quick="all" aria-pressed="true">All upcoming</button>
+    </div>
+  </div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>Worth planning a trip around</h2>
+    <p class="lede">The big dates coming up. Book rooms and tables early for these.</p>
+    <div class="big6" id="evBig"></div>
+  </div>
+</section>
+
+<section class="band" id="calendar">
+  <div class="wrap">
+    <h2>Every event</h2>
+    <div class="evbar">
+      <label for="evQ">Search<input id="evQ" type="search" placeholder="Band, venue or festival" autocomplete="off"></label>
+      <label for="evFrom">From<input id="evFrom" type="date"></label>
+      <label for="evTo">To<input id="evTo" type="date"></label>
+      <label for="evArea">Area<select id="evArea"><option value="">All areas</option></select></label>
+    </div>
+    <div class="kinds" id="evKinds" role="group" aria-label="Kind of event"></div>
+    <p class="count" id="evCount" aria-live="polite"></p>
+    <div id="evList"></div>
+    <div class="morewrap"><button class="btn" type="button" id="evMore" hidden>Show more</button></div>
+    <p class="src">Dates and prices come from <a href="https://www.floridashistoriccoast.com/events/">Florida’s Historic Coast</a> and were last updated <span id="evUpd"></span>. Plans change, so check the event’s own page before you go.</p>
+  </div>
+</section>
+
+<section class="band sand" id="season" hidden>
+  <div class="wrap">
+    <h2>Running all season</h2>
+    <p class="lede">Exhibits, tours and lights that last for weeks, so any day works.</p>
+    <div id="evSeason" style="margin-top:14px"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap panels">
+    <div class="panel"><img src="images/castillo.jpg" alt="" loading="lazy"><small>Plan your trip</small><h3>Build your days around it</h3><p>Choose your dates and we’ll line up places to go, with the events on each day.</p><a class="btn" href="st-augustine-plan.html">Plan your trip</a></div>
+    <div class="panel"><img src="images/colonial-oak-courtyard.jpg" alt="" loading="lazy"><small>For local businesses</small><h3>Running an event?</h3><p>Put it in front of visitors and the concierges who send them.</p><a class="btn" href="advertise.html?city=st-augustine#inquire">Tell us about it</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="st-augustine.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Written by the people who live and work in St. Augustine.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Eat &amp; drink</h4><ul>
+        <li><a href="waterfront-dining.html">Waterfront dining</a></li>
+        <li><a href="historic-dining.html">Historic dining</a></li>
+        <li><a href="breakfast-and-lunch.html">Breakfast &amp; lunch</a></li>
+        <li><a href="coffee-and-bakeries.html">Coffee &amp; bakeries</a></li>
+        <li><a href="pubs-and-taverns.html">Pubs &amp; taverns</a></li></ul></div>
+      <div><h4>Explore</h4><ul>
+        <li><a href="historic-attractions.html">Attractions</a></li>
+        <li><a href="st-george-street.html">St. George Street</a></li>
+        <li><a href="shopping-and-galleries.html">Shopping</a></li>
+        <li><a href="beaches.html">Beaches</a></li>
+        <li><a href="on-the-water.html">On the water</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="st-augustine-events.html">Events</a></li>
+        <li><a href="st-augustine-plan.html">Plan your trip</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="advertise.html">Advertise</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="index.html#book">Book a call</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html">All cities</a></li>
+
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script src="events-st-augustine.js"></script>
+<script src="events.js"></script>
+</body>
+</html>

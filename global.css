@@ -127,3 +127,6 @@ table.credits th{color:var(--soft);font-weight:500}
 .bk-form .btn{justify-self:start}
 @media(max-width:760px){.bk-item{grid-template-columns:96px minmax(0,1fr);gap:14px;padding:12px}.bk-item .btn{grid-column:1/-1;width:100%}.bk-pick,.bk-fields{grid-template-columns:minmax(0,1fr)}}
 #book,#bookForm{scroll-margin-top:84px}
+/* Advertise: brands we work with (text wordmarks until logo files are added) */
+.logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px;margin-top:30px;padding:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.logos span{font:700 clamp(20px,2.2vw,26px)/1 "DM Sans",sans-serif;letter-spacing:-.02em;color:var(--soft);opacity:.85}
