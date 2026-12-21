@@ -19,7 +19,6 @@
 .kinds button,.opt button{min-height:42px;padding:0 15px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:15px}
 .kinds button[aria-pressed=true],.opt button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 :root[data-theme=dark] .kinds button[aria-pressed=true],:root[data-theme=dark] .opt button[aria-pressed=true]{background:#eef1f6;border-color:#eef1f6;color:#172338}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kinds button[aria-pressed=true],:root:not([data-theme=light]) .opt button[aria-pressed=true]{background:#eef1f6;border-color:#eef1f6;color:#172338}}
 .count{color:var(--soft);font-size:15px;margin:20px 0 0;min-height:26px}
 .count button{border:0;background:none;color:var(--coralInk);font-weight:700;cursor:pointer;text-decoration:underline;min-height:26px}
 .mon{font-size:26px;margin:34px 0 4px;padding-bottom:10px;border-bottom:2px solid var(--ink)}

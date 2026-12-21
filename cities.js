@@ -4,7 +4,7 @@
 window.GIG_CITIES=[
 {slug:'st-augustine',n:'St. Augustine',st:'Florida',ab:'FL',lat:29.90,lon:-81.31,status:'live',home:'st-augustine.html',img:'hero-bay-lights',tag:'America’s oldest city'},
 {slug:'vilano-beach',n:'Vilano Beach',st:'Florida',ab:'FL',lat:29.92,lon:-81.30,status:'soon',tag:'A quiet barrier-island beach just north of St. Augustine',cats:['Eat & drink','Things to do','Beaches & water']},
-{slug:'jax-beach',n:'Jax Beach',st:'Florida',ab:'FL',lat:30.29,lon:-81.39,status:'preview',home:'jax-beach.html',img:'city-jax-beach',cr:'Kaitlynn Sorondo, Unsplash',tag:'Jacksonville, Neptune and Atlantic Beach',cats:['Eat & drink','Things to do','Beaches & water']},
+{slug:'jax-beach',n:'Jax Beach',st:'Florida',ab:'FL',lat:30.29,lon:-81.39,status:'preview',home:'jax-beach.html',img:'city-jax-beach',cr:'Quintin Soloviev, CC BY 4.0',tag:'Jacksonville, Neptune and Atlantic Beach',cats:['Eat & drink','Things to do','Beaches & water']},
 {slug:'daytona-beach',n:'Daytona Beach',st:'Florida',ab:'FL',lat:29.21,lon:-81.02,status:'soon',tag:'The beach, the boardwalk and the Speedway',cats:['Eat & drink','Things to do','Beaches & water']},
 {slug:'tampa',n:'Tampa',st:'Florida',ab:'FL',area:'Tampa Bay',lat:27.95,lon:-82.46,status:'soon',tag:'The Riverwalk, Ybor City and the bay',cats:['Eat & drink','Things to do','On the water']},
 {slug:'st-pete',n:'St. Pete',st:'Florida',ab:'FL',area:'Tampa Bay',lat:27.77,lon:-82.64,status:'preview',home:'st-pete.html',img:'city-st-pete',cr:'Myotus, CC0',tag:'St. Petersburg and the Gulf beaches',cats:['Eat & drink','Things to do','Beaches & water']},

@@ -22,15 +22,14 @@ pop.addEventListener('click',closePop);
 document.addEventListener('click',e=>{if(!e.target.closest('.mkt'))closePop()});
 addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(!sheet.hidden){setMenu(false);mb.focus()}if(!pop.hidden){closePop();mk.focus()}});
 matchMedia('(min-width:1240px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
-// light / dark switch: follows the device until the visitor picks, then remembers it
-const root=document.documentElement,dark=matchMedia('(prefers-color-scheme: dark)');
-const isDark=()=>root.dataset.theme?root.dataset.theme==='dark':dark.matches;
+// light / dark switch: starts light for everyone; if the visitor picks dark, remembers it
+const root=document.documentElement;
+const isDark=()=>root.dataset.theme==='dark';
 const tb=document.createElement('button');tb.id='themeBtn';tb.type='button';
 const sun='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
 const moon='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>';
 const paint=()=>{const d=isDark();tb.innerHTML=d?sun:moon;tb.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');tb.title=tb.getAttribute('aria-label')};
 tb.addEventListener('click',()=>{const t=isDark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('gig-theme',t)}catch(e){}paint()});
-dark.addEventListener('change',paint);
 mb.before(tb);paint();
 }
 

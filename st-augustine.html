@@ -34,6 +34,34 @@
 .credit{position:absolute;right:16px;bottom:12px;z-index:1;font-size:13px;color:#d9deea}
 @media(max-width:700px){.hero{min-height:auto}.hero .in{padding-top:130px;align-self:end}}
 
+/* featured restaurant spotlight */
+.spot{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:30px}
+.spot .ph{display:block;border-radius:20px;overflow:hidden;background:var(--navy);aspect-ratio:1200/630}
+.spot .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.spot .ph:hover img{transform:scale(1.02)}
+.spot .tag{display:inline-block;font-size:13px;font-weight:700;background:var(--coral);color:#fff;padding:5px 12px;border-radius:999px}
+.spot h3{font-size:clamp(32px,4vw,46px);margin-top:14px}
+.spot .sub{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--coralInk);font-size:20px;margin-top:4px}
+.spot p.d{color:var(--soft);margin-top:14px;max-width:46ch}
+@media(max-width:760px){.spot{grid-template-columns:minmax(0,1fr)}}
+
+/* after dark */
+.dark{background:var(--navy);color:#fff}
+.dark .lede{color:#dfe5ef}
+.dark h2 i{color:#ff9d94;font-weight:600}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.trio .fc{min-height:340px;border:1px solid rgb(255 255 255/.12)}
+@media(max-width:860px){.trio{grid-template-columns:minmax(0,1fr)}.trio .fc{min-height:260px}}
+
+/* passport sign-up photos */
+.pk .snaps{position:relative;height:300px;margin-top:28px;max-width:440px}
+.snap{position:absolute;width:56%;background:#fff;padding:10px 10px 34px;border-radius:4px;box-shadow:0 14px 30px rgb(0 0 0/.35)}
+.snap img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.snap span{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:#172338;font:italic 600 15px "Playfair Display",Georgia,serif}
+.snap.a{left:0;top:0;transform:rotate(-6deg)}
+.snap.b{right:0;top:30px;transform:rotate(5deg)}
+@media(max-width:760px){.pk .snaps{height:240px;max-width:360px}}
+
 .season{background:var(--coral);color:#fff;padding:14px max(5vw,16px)}
 .season .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
 .season b{font-family:"Playfair Display",Georgia,serif;font-size:20px}
@@ -198,32 +226,45 @@ form.join small{color:#5b667c;font-size:13px}
 
 <section class="band feat" id="featured">
   <div class="wrap">
-    <h2>Insider favorites</h2>
-    <p class="lede">Where we send friends who visit. Featured partners are marked, so guests always know.</p>
-    <div class="fgrid">
-      <a class="fc big" href="https://collagestaug.com/">
-        <img src="images/collage.jpg" alt="Plated seafood dish at Collage restaurant" loading="lazy">
+    <h2>Featured restaurant</h2>
+    <p class="lede">A place our team keeps going back to.</p>
+    <div class="spot">
+      <a class="ph" href="https://collagestaug.com/"><img src="images/sa-collage-feature.jpg" alt="Two plated dishes at Collage, a layered vegetable tower and grilled lobster tail with shrimp, with the Collage logo" loading="lazy"></a>
+      <div>
         <span class="tag">Featured restaurant</span>
         <h3>Collage</h3>
-        <p>An intimate fine-dining room in the historic district. Book ahead, especially during Nights of Lights.</p>
-        <span class="more">View the menu</span>
-      </a>
-      <div class="side">
-        <a class="fc" href="https://prohibitionkitchen.com/">
-          <img src="images/prohibition-kitchen.jpg" alt="Prohibition Kitchen sign on St. George Street" loading="lazy">
-          <span class="tag">Guest Insiders favorite</span>
-          <h3>Prohibition Kitchen</h3>
-          <p>Gastropub on St. George Street with live music most nights.</p>
-        </a>
-        <a class="fc" href="https://www.thecolonialoakmusicpark.com/">
-          <img src="images/colonial-oak.jpg" alt="Crowd at an outdoor live music stage under string lights" loading="lazy">
-          <span class="tag">Featured partner</span>
-          <h3>Colonial Oak Music Park</h3>
-          <p>Open-air live music under the oaks, a block off St. George Street.</p>
-        </a>
+        <p class="sub">Artful global dining</p>
+        <p class="d">An intimate fine-dining room in the historic district, with a menu that travels the world from one small kitchen. Book ahead, especially during Nights of Lights.</p>
+        <div class="acts"><a class="btn" href="https://collagestaug.com/food-menu">View the menu</a><a class="btn ghost" href="https://collagestaug.com/">Visit Collage</a></div>
       </div>
     </div>
-    <p class="note">Sample placements using businesses from the current site, to show advertisers how a featured listing looks.</p>
+  </div>
+</section>
+
+<section class="band dark" id="after-dark">
+  <div class="wrap">
+    <h2>St. Augustine <i>after dark</i></h2>
+    <p class="lede">When the sun goes down, St. Augustine comes alive with sunset cruises, live music, waterfront bars, ghost tours, lively entertainment and late-night shopping.</p>
+    <div class="trio">
+      <a class="fc" href="https://prohibitionkitchen.com/">
+        <img src="images/sa-prohibition-kitchen.jpg" alt="The Prohibition Kitchen sign, with a vintage truck, hanging over St. George Street" loading="lazy">
+        <span class="tag">Guest Insiders favorite</span>
+        <h3>Prohibition Kitchen</h3>
+        <p>Gastropub on St. George Street with live music most nights.</p>
+      </a>
+      <a class="fc" href="waterfront-dining.html">
+        <img src="images/sa-beachside.jpg" alt="Salt Life Food Shack lit up in blue at night under a crescent moon" loading="lazy">
+        <span class="tag">Beachside dining</span>
+        <h3>Dinner by the beach</h3>
+        <p>Rooftop decks and toes-in-the-sand tables, open late on Anastasia Island.</p>
+      </a>
+      <a class="fc" href="https://www.thecolonialoakmusicpark.com/">
+        <img src="images/sa-colonial-oak-music.jpg" alt="A band playing to a crowd under string lights and flags at Colonial Oak Music Park" loading="lazy">
+        <span class="tag">Featured hot spot</span>
+        <h3>Colonial Oak Music Park</h3>
+        <p>Free open-air live music under the oaks, a block off St. George Street.</p>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -240,16 +281,20 @@ form.join small{color:#5b667c;font-size:13px}
   <img src="images/st-george-street.jpg" alt="" loading="lazy">
   <div class="wrap pk">
     <div>
-      <h2>Guest perks you won't find anywhere else</h2>
-      <p class="lede">Join the insiders list for complimentary perks and discounts from our partners, plus a monthly draw to win dinner for two.</p>
+      <h2>Get your free Guest Insiders Passport</h2>
+      <p class="lede">Save up to 50% at participating local spots. Sign up with your email and we’ll send your passport to you, free.</p>
+      <div class="snaps" aria-hidden="true">
+        <div class="snap a"><img src="images/sa-hero-7.jpg" alt="" loading="lazy"><span>Local flavors</span></div>
+        <div class="snap b"><img src="images/sa-flagler-fountain.jpg" alt="" loading="lazy"><span>Explore the old city</span></div>
+      </div>
     </div>
     <form class="join" id="joinForm" novalidate name="insiders-list" method="POST">
-      <input type="hidden" name="form-name" value="insiders-list"><input type="hidden" name="_subject" value="Insiders list sign-up from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="form-name" value="insiders-list"><input type="hidden" name="_subject" value="Free passport sign-up from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
       <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <label for="jn">Name<input id="jn" name="name" autocomplete="name"></label>
       <label for="je">Email<input id="je" name="email" type="email" autocomplete="email" aria-describedby="jeErr"></label>
       <span class="err" id="jeErr" hidden>Enter an email like name@example.com</span>
-      <button class="btn" type="submit">Yes please, send me perks</button>
+      <button class="btn" type="submit">Send me my free passport</button>
       <small>You can unsubscribe at any time.</small>
       <div class="ok" id="joinOk" hidden></div>
     </form>
@@ -375,7 +420,7 @@ $('#joinForm').addEventListener('submit',e=>{
   e.preventDefault();const em=$('#je'),ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
   $('#jeErr').hidden=ok;em.setAttribute('aria-invalid',String(!ok));
   if(!ok){em.focus();return}
-  const n=$('#jn').value.trim();GIG_SEND(e.target,$('#joinOk'),`Thanks${n?', '+n:''}! You’re on the insiders list.`);
+  const n=$('#jn').value.trim();GIG_SEND(e.target,$('#joinOk'),`Thanks${n?', '+n:''}! You’re signed up. We’ll email your free passport to you.`);
 });
 
 // Hero slideshow. To change it, edit this list: photo file in images/, description, caption.
@@ -427,5 +472,6 @@ document.querySelectorAll('.stat b').forEach(b=>statObs.observe(b));
 
 }
 </script>
+<script src="weather.js"></script>
 </body>
 </html>

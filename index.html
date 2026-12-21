@@ -53,7 +53,10 @@
 
 <style>
 .hero .mosaic{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:3px}
-.hero .mosaic img{width:100%;height:100%;object-fit:cover}
+.hero .mosaic span{position:relative;overflow:hidden;background:#0e1c33}
+.hero .mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.4s ease}
+.hero .mosaic img.in{opacity:0}
+#mPause{position:absolute;right:16px;bottom:14px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;display:grid;place-items:center;background:rgb(14 28 51/.6);color:#fff;cursor:pointer}
 .hero::after{background:linear-gradient(90deg,rgb(10 20 38/.9) 0%,rgb(10 20 38/.7) 45%,rgb(10 20 38/.25) 85%),linear-gradient(0deg,rgb(10 20 38/.5),transparent 40%)}
 @media(max-width:700px){.hero .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}}
 .hero .sub{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:15px}
@@ -61,10 +64,11 @@
 </style>
 <main>
 <section class="hero">
-  <div class="mosaic" aria-hidden="true">
-    <img src="images/hero-bay-lights.jpg" alt=""><img src="images/city-st-pete.jpg" alt=""><img src="images/city-new-orleans.jpg" alt="">
-    <img src="images/city-key-west.jpg" alt=""><img src="images/city-clearwater.jpg" alt=""><img src="images/city-jax-beach.jpg" alt="">
+  <div class="mosaic" id="mosaic" aria-hidden="true">
+    <span><img src="images/sa-hero-1.jpg" alt="" fetchpriority="high"></span><span><img src="images/city-st-pete.jpg" alt=""></span><span><img src="images/city-new-orleans.jpg" alt=""></span>
+    <span><img src="images/city-key-west.jpg" alt=""></span><span><img src="images/city-clearwater.jpg" alt=""></span><span><img src="images/city-jax-beach.jpg" alt=""></span>
   </div>
+  <button type="button" id="mPause" aria-label="Pause rotating photos"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path id="mIcon" d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/></svg></button>
   <div class="in">
     <span class="kicker">15 cities · FL · GA · SC · LA</span>
     <h1>Where the locals would send you</h1>
@@ -312,5 +316,28 @@ form.addEventListener('submit',e=>{e.preventDefault();
   GIG_SEND(e.target,$('#bkOk'),`Thanks! We got your request for ${when}. We’ll email you to confirm.`)});
 }
 </script>
+<script>
+// Hero mosaic: every few seconds one tile crossfades to a new photo from a live city.
+{
+const pool=['hero-bay-lights','sa-hero-4','sa-hero-5','sa-hero-8','sa-hero-3','kw-oldtown','kw-seaport','no-square','no-streetcar','no-balconies','cw-aerial','cw-beach','jx-surfer','jx-night','sp-st-pete-pier-head','sp-passagrille-sunset','sp-fort-de-soto-sunset','city-st-pete','city-new-orleans','city-key-west','city-clearwater','city-jax-beach','sa-hero-1'];
+const tiles=[...document.querySelectorAll('#mosaic span')],btn=document.getElementById('mPause'),icon=document.getElementById('mIcon');
+const showing=()=>tiles.map(t=>t.lastElementChild.getAttribute('src').replace(/^images\/|\.jpg$/g,''));
+let n=0,next=0,timer=0,on=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+function swap(){
+  const t=tiles[[0,4,2,3,1,5][n++%6]],used=showing();
+  let f;do{f=pool[next++%pool.length]}while(used.includes(f));
+  const img=new Image();img.alt='';img.className='in';img.src='images/'+f+'.jpg';
+  // only swap once the new photo has loaded; a photo that fails is skipped
+  img.decode().then(()=>{t.appendChild(img);setTimeout(()=>img.classList.remove('in'),40);
+    setTimeout(()=>{while(t.children.length>1)t.firstElementChild.remove()},1600)},()=>{});
+}
+function play(v){on=v;clearInterval(timer);if(v)timer=setInterval(swap,3500);
+  btn.setAttribute('aria-label',v?'Pause rotating photos':'Play rotating photos');icon.setAttribute('d',v?'M3 2h3v10H3zM8 2h3v10H8z':'M4 2l8 5-8 5z')}
+btn.addEventListener('click',()=>play(!on));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else if(on)play(true)});
+play(on);
+}
+</script>
+<script src="weather.js"></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 /* Guest Insiders Guide company pages: home, all cities, coming-soon cities, concierge, advertise */
 .hero{min-height:min(78vh,680px)}
 .hero .in{padding:130px max(5vw,16px) 64px;align-self:center}
-.hero h1{font-size:clamp(38px,6vw,64px);max-width:15ch}
+.hero h1{font-size:clamp(38px,6vw,64px);max-width:15ch;text-wrap:balance}
 .hero p{font-size:18px;max-width:50ch;margin-top:14px;color:#e7e9f3}
 .hero .credit{position:absolute;right:16px;bottom:12px;z-index:1;font-size:13px;color:#d9deea}
 .kicker{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgb(255 255 255/.14);padding:6px 12px;border-radius:999px;margin-bottom:16px}

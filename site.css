@@ -1,6 +1,5 @@
 /* Guest Insiders Guide: shared styles for every page and every market */
 :root{color-scheme:light;--navy:#1b2e45;--coral:#d2524a;--bg:#ffffff;--ink:#172338;--soft:#4b5870;--coralInk:#b8403a;--sea:#1f7a8c;--card:#ffffff;--line:#e3e6ee;--tint:#fbeeec;--sand:#f6f1e8}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1826;--ink:#eef1f6;--soft:#aab4c5;--coralInk:#ff8a7f;--sea:#5cc3d4;--card:#16223a;--line:#26344f;--tint:#1d2234;--sand:#131e30}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#0f1826;--ink:#eef1f6;--soft:#aab4c5;--coralInk:#ff8a7f;--sea:#5cc3d4;--card:#16223a;--line:#26344f;--tint:#1d2234;--sand:#131e30}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}

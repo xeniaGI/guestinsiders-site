@@ -104,7 +104,7 @@
 
 <section class="band sand">
   <div class="wrap">
-    <h2>Booking partners</h2>
+    <h2>Where to book</h2>
     <p class="lede">We send you to trusted booking sites to reserve your tour or ticket.</p>
     <div class="xparts">
       <a class="btn" href="https://tourpass.com/st-augustine/max/">TourPass St. Augustine</a>
@@ -165,7 +165,7 @@ function show(q){
   r.innerHTML=`<h2>Experiences ${c?'in '+c.n:'for “'+q.replace(/[<>&"]/g,'')+'”'}</h2>
     <p class="lede" style="margin-top:8px">Choose where to see times and prices${c?', or open our local guide':''}.</p>
     <div class="acts">${btns.join('')}${guide}</div>
-    <p class="note">Booking opens on the partner’s site.</p>`;
+    <p class="note">Booking opens on the tour company’s site.</p>`;
   r.hidden=false;r.scrollIntoView({behavior:'smooth',block:'start'});
 }
 $('#xForm').addEventListener('submit',e=>{e.preventDefault();show($('#xq').value)});
