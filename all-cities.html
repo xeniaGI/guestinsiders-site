@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guest Insiders Guide | Local insider city guides</title>
+<link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta name="description" content="Local insider guides to St. Augustine, Vilano Beach, Jax Beach, Daytona Beach, Tampa, St. Pete, Clearwater, Sarasota, Fort Myers, Miami, Fort Lauderdale, Key West, Savannah, Charleston and New Orleans.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Guest Insiders Guide">
+<meta property="og:title" content="Guest Insiders Guide | Local insider city guides">
+<meta property="og:description" content="Local insider guides to St. Augustine, Vilano Beach, Jax Beach, Daytona Beach, Tampa, St. Pete, Clearwater, Sarasota, Fort Myers, Miami, Fort Lauderdale, Key West, Savannah, Charleston and New Orleans.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/hero-bay-lights.jpg">
+<meta property="og:url" content="https://guestinsidersguide.com/all-cities">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://guestinsidersguide.com/all-cities">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="global.css">
+</head>
+<body data-city="">
+
+<header id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Guest Insiders Guide home">
+      <img src="images/gig-icon.svg" alt="" width="40" height="40">
+      <b>Guest Insiders Guide</b>
+    </a>
+    <div class="mkt">
+      <button id="mktBtn" aria-expanded="false" aria-controls="mktPop">Choose a city <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      <div class="pop" id="mktPop" hidden></div>
+    </div>
+    <nav class="links" aria-label="Main">
+      <a href="cities.html">All cities</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="st-augustine.html">St. Augustine guide</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="btn adv" href="advertise.html">Advertise</a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div id="sheet" hidden>
+  <a href="cities.html">All cities</a>
+  <a href="experiences.html">Experiences</a>
+  <a href="st-augustine.html">St. Augustine guide</a>
+  <a href="#about">About Guest Insiders</a>
+  <a class="btn" href="advertise.html">Advertise with us</a>
+</div>
+
+<style>
+.hero .mosaic{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:3px}
+.hero .mosaic span{position:relative;overflow:hidden;background:#0e1c33}
+.hero .mosaic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.4s ease}
+.hero .mosaic img.in{opacity:0}
+#mPause{position:absolute;right:16px;bottom:14px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;display:grid;place-items:center;background:rgb(14 28 51/.6);color:#fff;cursor:pointer}
+.hero::after{background:linear-gradient(90deg,rgb(10 20 38/.9) 0%,rgb(10 20 38/.7) 45%,rgb(10 20 38/.25) 85%),linear-gradient(0deg,rgb(10 20 38/.5),transparent 40%)}
+@media(max-width:700px){.hero .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr)}}
+.hero .sub{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:15px}
+.hero .sub a{color:#fff;font-weight:700}
+</style>
+<main>
+<section class="hero">
+  <div class="mosaic" id="mosaic" aria-hidden="true">
+    <span><img src="images/sa-hero-1.jpg" alt="" fetchpriority="high"></span><span><img src="images/city-st-pete.jpg" alt=""></span><span><img src="images/city-new-orleans.jpg" alt=""></span>
+    <span><img src="images/city-key-west.jpg" alt=""></span><span><img src="images/city-clearwater.jpg" alt=""></span><span><img src="images/city-jax-beach.jpg" alt=""></span>
+  </div>
+  <button type="button" id="mPause" aria-label="Pause rotating photos"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path id="mIcon" d="M3 2h3v10H3zM8 2h3v10H8z" fill="currentColor"/></svg></button>
+  <div class="in">
+    <span class="kicker">15 cities · FL · GA · SC · LA</span>
+    <h1>Where the locals would send you</h1>
+    <p>Insider city guides, curated by hospitality professionals and local residents. Start in St. Augustine, America’s oldest city. Fourteen more are on the way.</p>
+    <form class="go-city" id="goCity">
+      <label class="vh" for="citySel">Choose a city</label>
+      <select id="citySel"></select>
+      <button class="btn" type="submit">Open the guide</button>
+    </form>
+    <div class="sub"><a href="cities.html">See all 15 cities</a><a href="advertise.html">Advertise with us</a><a href="#book">Book a call</a></div>
+  </div>
+</section>
+
+<section class="band" id="cities">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><h2>Choose your city</h2><p class="lede">Every city gets its own guide and its own local listings. What they share is how we run them.</p></div>
+    </div>
+    <div class="chips" id="stateChips" role="group" aria-label="Filter cities by state"></div>
+    <div class="cgrid" id="cityGrid"></div>
+  </div>
+</section>
+
+<section class="band markets">
+  <div class="wrap mk">
+    <div>
+      <h2>One guide, city by city</h2>
+      <p class="lede">From the Atlantic coast to the Gulf, the Keys and the Lowcountry. Each new city uses the same tested guide, so it goes live with the same easy way to find a table, a tour or a beach.</p>
+      <div class="legend"><span><i style="background:#d2524a"></i>Live guide</span><span><i style="background:#fff;box-shadow:inset 0 0 0 1px #8894a8"></i>Coming soon</span></div>
+      <div class="acts" style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap"><a class="btn" href="cities.html">All cities</a><a class="btn ghost" href="cities.html#next">Bring us to your city</a></div>
+    </div>
+    <canvas id="globe" role="img" aria-label="Spinning globe with pins on all 15 Guest Insiders cities"></canvas>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <h2>Local knowledge, put where guests can find it</h2>
+    <p class="lede">Over 20 years of connecting visitors with the places locals love. We work with two groups who both want guests to have a great trip: local businesses that want to be found, and the concierges who point guests in the right direction.</p>
+    <div class="three">
+      <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><h3>City guides online</h3><p>Each city has its own guide, organized by what visitors look for, with every listing linked to the business’s own website.</p></div>
+      <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h11l5 5v9H4z"/><path d="M15 5v5h5M8 14h8M8 17h5"/></svg></div><h3>Cards &amp; promotions</h3><p>Printed advertising cards and promotions, placed where guests and concierges pick them up while they plan.</p></div>
+      <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17h16M6 17a6 6 0 0112 0M12 8V6M10 6h4"/></svg></div><h3>Concierge support</h3><p>Concierges get an up-to-date set of local resources to share with guests, in every city we cover.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>How we choose every listing</h2>
+    <p class="lede">No cookie-cutter recommendations. The same rules apply in every city.</p>
+    <ul class="rules">
+      <li><b>Places visitors actually use</b><span>Restaurants, cafés, bars, spas, watersports, gift shops and attractions.</span></li>
+      <li><b>Open and active only</b><span>If a business closes, it comes off the guide.</span></li>
+      <li><b>Quality over quantity</b><span>Fewer, better places, each linked to its own website.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap panels">
+    <div class="panel"><img src="images/cordova-chophouse.jpg" alt="" loading="lazy"><small>For concierge</small><h3>Resources for your guests</h3><p>Referral cards with guest perks, printed guides and an always-current online guide to send guests to. We set up your desk and keep it stocked.</p><a class="btn" href="for-concierge.html">Set up your desk</a></div>
+    <div class="panel"><img src="images/colonial-oak-courtyard.jpg" alt="" loading="lazy"><small>For local businesses</small><h3>Be the place guests hear about</h3><p>Online listings plus printed cards and promotions, placed where guests and concierges will see them, in any Guest Insiders city.</p><a class="btn" href="advertise.html">Advertise with us</a></div>
+  </div>
+</section>
+
+<section class="band" id="book">
+  <div class="wrap">
+    <h2>Book a call</h2>
+    <p class="lede">Pick a topic, a day and a time that suit you. We’ll email you to confirm.</p>
+    <div class="bk-list" id="bkList">
+      <article class="bk-item"><img src="images/colonial-oak-courtyard.jpg" alt="" loading="lazy"><div><h3>Advertising consultation</h3><p>Talk through online listings, printed cards and promotions for your business.</p></div><button class="btn" type="button" data-svc="Advertising consultation">Book</button></article>
+      <article class="bk-item"><img src="images/cordova-chophouse.jpg" alt="" loading="lazy"><div><h3>Concierge desk setup</h3><p>Referral cards, printed guides and the online guide, set up at your front desk.</p></div><button class="btn" type="button" data-svc="Concierge desk setup">Book</button></article>
+      <article class="bk-item"><img src="images/st-george-courtyard.jpg" alt="" loading="lazy"><div><h3>Inquiry call</h3><p>Not sure where to start? Book a call and ask us anything.</p></div><button class="btn" type="button" data-svc="Inquiry call">Book</button></article>
+    </div>
+
+    <form class="gform bk-form" id="bookForm" novalidate hidden name="book-a-call" method="POST">
+      <input type="hidden" name="form-name" value="book-a-call"><input type="hidden" name="_subject" value="Booking request from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <div class="bk-top"><h3 id="bkTitle">Choose a day and time</h3><button class="bk-x" type="button" id="bkClose" aria-label="Close booking">×</button></div>
+      <input id="bs" name="service" type="hidden">
+      <input id="bd" name="date" type="hidden">
+      <input id="bt" name="time" type="hidden">
+      <div class="bk-pick">
+        <div class="cal" id="cal">
+          <div class="cal-head"><button type="button" id="calPrev" aria-label="Previous month">‹</button><b id="calMonth" aria-live="polite"></b><button type="button" id="calNext" aria-label="Next month">›</button></div>
+          <div class="cal-grid cal-dow" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+          <div class="cal-grid" id="calDays" role="group" aria-label="Choose a day"></div>
+        </div>
+        <div class="slots">
+          <p class="slots-h" id="slotsH">Choose a day to see open times.</p>
+          <div class="slot-grid" id="slots" role="group" aria-label="Choose a time"></div>
+          <small>All times are Eastern Time (ET).</small>
+        </div>
+      </div>
+      <span class="err" id="bwErr" hidden>Please choose a day and a time.</span>
+      <div class="bk-fields">
+        <label for="bn">Your name<input id="bn" name="name" autocomplete="name" aria-describedby="bnErr"></label>
+        <label for="be">Email<input id="be" name="email" type="email" autocomplete="email" aria-describedby="beErr"></label>
+        <label for="bp">Phone (optional)<input id="bp" name="phone" type="tel" autocomplete="tel"></label>
+        <label for="bb">Business or property (optional)<input id="bb" name="business" autocomplete="organization"></label>
+      </div>
+      <span class="err" id="bnErr" hidden>Please enter your name.</span>
+      <span class="err" id="beErr" hidden>Please enter a valid email address.</span>
+      <label for="bm">Anything we should know? (optional)<textarea id="bm" name="notes" rows="3"></textarea></label>
+      <button class="btn" type="submit" id="bkGo">Request this time</button>
+      <p class="ok" id="bkOk" hidden role="status"></p>
+      <small>This sends a booking request. We’ll email you to confirm the time.</small>
+    </form>
+  </div>
+</section>
+
+<section class="band navyband">
+  <div class="wrap formwrap">
+    <div>
+      <h2>Get Guest Insiders updates</h2>
+      <p class="lede">New cities, new places and local picks for your next trip. Free, straight to your inbox.</p>
+    </div>
+    <form class="gform" id="upd" novalidate style="color:var(--ink)" name="city-updates" method="POST">
+      <input type="hidden" name="form-name" value="city-updates"><input type="hidden" name="_subject" value="Newsletter sign-up from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+      <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+      <label for="ue">Email<input id="ue" name="email" type="email" autocomplete="email" aria-describedby="ueErr"></label>
+      <span class="err" id="ueErr" hidden>Please enter a valid email address.</span>
+      <label for="uc">City you’re planning for<select id="uc" name="city"><option value="">Any city</option></select></label>
+      <button class="btn" type="submit">Sign me up</button>
+      <p class="ok" id="uOk" hidden role="status"></p>
+      <small>No spam. We never share your information.</small>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo foot" href="index.html"><img src="images/gig-logo.png" alt="Guest Insiders Guide" width="438" height="272"></a>
+        <p style="margin-top:12px;max-width:36ch">Local insider guides, curated by hospitality professionals and local residents. Over 20 years in Florida hospitality.</p>
+        <p style="margin-top:12px"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><br><a href="tel:+19043475955">904-347-5955</a></p>
+      </div>
+      <div><h4>Cities</h4><ul id="footCities"></ul></div>
+      <div><h4>Work with us</h4><ul>
+        <li><a href="advertise.html">Advertise</a></li>
+        <li><a href="for-concierge.html">For concierge</a></li>
+        <li><a href="cities.html#next">Bring us to your city</a></li></ul></div>
+      <div><h4>Guest Insiders</h4><ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="experiences.html">Experiences</a></li>
+        <li><a href="advertise.html#inquire">Contact</a></li>
+        <li><a href="#book">Book a call</a></li>
+        <li><a href="https://www.instagram.com/guestinsidersguide/">Instagram</a></li>
+        <li><a href="cities.html#credits">Photo credits</a></li></ul></div>
+    </div>
+  </div>
+</footer>
+
+<script src="cities.js"></script>
+<script src="site.js"></script>
+<script>
+document.getElementById('footCities').innerHTML=GIG_CITIES.map(c=>`<li><a href="${GIG_CITY_URL(c)}">${c.n}${GIG_OPEN(c)?'':' <small style="opacity:.7">(soon)</small>'}</a></li>`).join('');
+</script>
+<script src="globe.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),C=GIG_CITIES;
+const opt=c=>`<option value="${c.slug}">${GIG_WHERE(c)}${GIG_OPEN(c)?'':' (coming soon)'}</option>`;
+const states=[...new Set(C.map(c=>c.st))];
+const grouped=states.map(s=>`<optgroup label="${s}">${C.filter(c=>c.st===s).map(opt).join('')}</optgroup>`).join('');
+$('#citySel').innerHTML=grouped;$('#uc').insertAdjacentHTML('beforeend',grouped);
+$('#goCity').addEventListener('submit',e=>{e.preventDefault();location.href=GIG_CITY_URL(C.find(c=>c.slug===$('#citySel').value))});
+const card=(c,i)=>{const live=GIG_OPEN(c);const big=c.status==='live'?' big':'';
+  const bg=c.img?`<img src="images/${c.img}.jpg" alt="" loading="lazy">`:`<span class="mark" aria-hidden="true">${c.ab}</span>`;
+  return `<a class="cc${c.img?'':' type '+c.ab}${big}" href="${GIG_CITY_URL(c)}">${bg}<span class="st${live?' live':''}">${GIG_LABEL(c)}</span>${c.area?`<span class="area">${c.area}</span>`:''}<div class="tx"><h3>${c.n}</h3><p>${c.st} · ${c.tag}</p></div></a>`};
+let state='All';
+const draw=()=>{
+  $('#stateChips').innerHTML=['All',...states].map(s=>`<button class="chip" data-s="${s}" aria-pressed="${s===state}">${s==='All'?'All '+C.length+' cities':s}</button>`).join('');
+  $('#cityGrid').innerHTML=C.filter(c=>state==='All'||c.st===state).map(card).join('');
+};
+draw();
+$('#stateChips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){state=b.dataset.s;draw()}});
+$('#upd').addEventListener('submit',e=>{e.preventDefault();const em=$('#ue'),ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+  $('#ueErr').hidden=ok;em.setAttribute('aria-invalid',String(!ok));if(!ok){em.focus();return}
+  const c=C.find(x=>x.slug===$('#uc').value);GIG_SEND(e.target,$('#uOk'),`Thanks! You’re signed up${c?' for '+c.n+' updates':''}.`)});
+}
+</script>
+<script>
+// Book a call: calendar and time picker.
+// Change the open days and hours here. days: 0=Sun … 6=Sat. Hours are Eastern Time, 24-hour clock.
+// closed: dates you are not taking calls, written year-month-day.
+const BOOK={days:[1,2,3,4,5],from:9,to:17,step:30,ahead:60,
+  closed:['2026-12-24','2026-12-25','2027-01-01']};
+{
+const $=s=>document.querySelector(s),form=$('#bookForm');
+const pad=n=>String(n).padStart(2,'0');
+// today's date in St. Augustine, so the calendar is right wherever the visitor is
+const [ty,tm,td]=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date()).split('-').map(Number);
+const first=new Date(ty,tm-1,td+1),last=new Date(ty,tm-1,td+BOOK.ahead);
+let view=new Date(first.getFullYear(),first.getMonth(),1),day=null,time='';
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const nice=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+const open=d=>d>=first&&d<=last&&BOOK.days.includes(d.getDay())&&!BOOK.closed.includes(iso(d));
+const clock=m=>{const h=Math.floor(m/60),mm=m%60;return `${(h+11)%12+1}:${pad(mm)} ${h<12?'am':'pm'}`};
+function drawCal(){
+  $('#calMonth').textContent=view.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+  $('#calPrev').disabled=view<=new Date(first.getFullYear(),first.getMonth(),1);
+  $('#calNext').disabled=new Date(view.getFullYear(),view.getMonth()+1,1)>last;
+  const n=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+  let h='<span></span>'.repeat(view.getDay());
+  for(let i=1;i<=n;i++){const d=new Date(view.getFullYear(),view.getMonth(),i);
+    h+=`<button type="button" data-d="${iso(d)}" aria-label="${nice(d)}" aria-pressed="${day&&iso(day)===iso(d)}"${open(d)?'':' disabled'}>${i}</button>`}
+  $('#calDays').innerHTML=h;
+}
+function drawSlots(){
+  if(!day){$('#slotsH').textContent='Choose a day to see open times.';$('#slots').innerHTML='';return}
+  $('#slotsH').textContent=nice(day);
+  let h='';for(let m=BOOK.from*60;m<BOOK.to*60;m+=BOOK.step){const t=clock(m);h+=`<button type="button" data-t="${t}" aria-pressed="${t===time}">${t}</button>`}
+  $('#slots').innerHTML=h;
+}
+function sync(){$('#bd').value=day?nice(day):'';$('#bt').value=time?time+' ET':'';$('#bkGo').textContent=day&&time?`Request ${clock0()}`:'Request this time'}
+const clock0=()=>`${day.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})} at ${time}`;
+function start(svc){
+  $('#bs').value=svc;$('#bkTitle').textContent=svc;$('#bkOk').hidden=true;
+  document.querySelectorAll('.bk-item').forEach(a=>a.classList.toggle('on',a.querySelector('[data-svc]').dataset.svc===svc));
+  form.hidden=false;drawCal();drawSlots();sync();
+  form.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+  $('#calDays').querySelector('button:not(:disabled)')?.focus({preventScroll:true});
+}
+$('#bkList').addEventListener('click',e=>{const b=e.target.closest('[data-svc]');if(b)start(b.dataset.svc)});
+$('#bkClose').addEventListener('click',()=>{form.hidden=true;document.querySelectorAll('.bk-item').forEach(a=>a.classList.remove('on'));$('#book').scrollIntoView({block:'start'})});
+$('#calPrev').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);drawCal()});
+$('#calNext').addEventListener('click',()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);drawCal()});
+$('#calDays').addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(!b||b.disabled)return;
+  const [y,m,d]=b.dataset.d.split('-').map(Number);day=new Date(y,m-1,d);time='';$('#bwErr').hidden=true;drawCal();drawSlots();sync();
+  $('#calDays').querySelector(`[data-d="${b.dataset.d}"]`).focus()});
+$('#slots').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;time=b.dataset.t;$('#bwErr').hidden=true;drawSlots();sync();
+  $('#slots').querySelector(`[data-t="${time}"]`).focus()});
+form.addEventListener('reset',()=>setTimeout(()=>{day=null;time='';$('#bs').value=$('#bkTitle').textContent;drawCal();drawSlots();sync()}));
+form.addEventListener('submit',e=>{e.preventDefault();
+  const nm=$('#bn'),em=$('#be'),okW=!!(day&&time),okN=nm.value.trim()!=='',okE=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
+  $('#bwErr').hidden=okW;$('#bnErr').hidden=okN;$('#beErr').hidden=okE;
+  nm.setAttribute('aria-invalid',String(!okN));em.setAttribute('aria-invalid',String(!okE));
+  if(!okW){$('#calDays').querySelector('button:not(:disabled)')?.focus();return}
+  if(!okN){nm.focus();return} if(!okE){em.focus();return}
+  const when=clock0();
+  GIG_SEND(e.target,$('#bkOk'),`Thanks! We got your request for ${when}. We’ll email you to confirm.`)});
+}
+</script>
+<script>
+// Hero mosaic: every few seconds one tile crossfades to a new photo from a live city.
+{
+const pool=['hero-bay-lights','sa-hero-4','sa-hero-5','sa-hero-8','sa-hero-3','kw-oldtown','kw-seaport','no-square','no-streetcar','no-balconies','cw-aerial','cw-beach','jx-surfer','jx-night','sp-st-pete-pier-head','sp-passagrille-sunset','sp-fort-de-soto-sunset','city-st-pete','city-new-orleans','city-key-west','city-clearwater','city-jax-beach','sa-hero-1'];
+const tiles=[...document.querySelectorAll('#mosaic span')],btn=document.getElementById('mPause'),icon=document.getElementById('mIcon');
+const showing=()=>tiles.map(t=>t.lastElementChild.getAttribute('src').replace(/^images\/|\.jpg$/g,''));
+let n=0,next=0,timer=0,on=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+function swap(){
+  const t=tiles[[0,4,2,3,1,5][n++%6]],used=showing();
+  let f;do{f=pool[next++%pool.length]}while(used.includes(f));
+  const img=new Image();img.alt='';img.className='in';img.src='images/'+f+'.jpg';
+  // only swap once the new photo has loaded; a photo that fails is skipped
+  img.decode().then(()=>{t.appendChild(img);setTimeout(()=>img.classList.remove('in'),40);
+    setTimeout(()=>{while(t.children.length>1)t.firstElementChild.remove()},1600)},()=>{});
+}
+function play(v){on=v;clearInterval(timer);if(v)timer=setInterval(swap,3500);
+  btn.setAttribute('aria-label',v?'Pause rotating photos':'Play rotating photos');icon.setAttribute('d',v?'M3 2h3v10H3zM8 2h3v10H8z':'M4 2l8 5-8 5z')}
+btn.addEventListener('click',()=>play(!on));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearInterval(timer);else if(on)play(true)});
+play(on);
+}
+</script>
+<script src="weather.js"></script>
+</body>
+</html>

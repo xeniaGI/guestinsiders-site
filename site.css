@@ -95,3 +95,6 @@ footer .proto{margin-top:36px;padding-top:18px;border-top:1px solid #26344f;font
 @media(max-width:480px){#nav .wrap{gap:10px}#menuBtn{padding:0 14px}#themeBtn{width:40px;height:40px}}
 @media(max-width:400px){.logo b{font-size:17px}}
 @media(max-width:360px){#nav .wrap{gap:8px;padding-inline:12px}.logo{gap:6px}.logo img{width:34px;height:34px}.logo b{font-size:15px}#themeBtn{width:38px;height:38px}#menuBtn{padding:0 12px}}
+/* St. Augustine only, for now: hides the city menu, the phone menu's "change city" line
+   and the "One guide, more cities" section. Delete the next line to bring them all back. */
+body[data-city="st-augustine"] :is(.mkt,#sheet .city,#markets){display:none}
