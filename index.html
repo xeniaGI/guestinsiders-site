@@ -208,12 +208,14 @@ form.join small{color:#5b667c;font-size:13px}
   <span class="credit" id="sCap">Castillo de San Marcos at sunset</span>
 </section>
 
-<div class="season">
+<div class="season" id="season">
   <div class="wrap">
-    <span><b>Nights of Lights is on now.</b> Millions of white lights across the old city every evening this season.</span>
-    <a href="https://www.citystaug.com/515/Light-Up-Night">Where to see them</a>
+    <span><b>Nights of Lights is on now.</b> Every evening through January 18.</span>
+    <span style="display:flex;flex-wrap:wrap;gap:4px 24px"><a href="nights-of-lights.html">Where to walk, park and eat</a>
+    <a href="new-years-eve.html" id="nyeLink">New Year’s Eve events</a><script>if(Date.now()>Date.parse('2027-01-01T06:00:00Z'))document.getElementById('nyeLink').remove()</script></span>
   </div>
 </div>
+<script>/* the Nights of Lights banner takes itself down after the last night */if(Date.now()>Date.parse('2027-01-19T07:00:00Z'))document.getElementById('season').remove()</script>
 
 <section class="band" id="guide">
   <div class="wrap">

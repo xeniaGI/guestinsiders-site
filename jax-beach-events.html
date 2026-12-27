@@ -75,6 +75,7 @@
   <div class="wrap">
     <h2>Worth planning a trip around</h2>
     <p class="lede">The big dates coming up. Book rooms and tables early for these.</p>
+    <p id="nyeLink" style="margin-top:10px"><a href="new-years-eve.html" style="font-weight:700;color:var(--coralInk)">New Year’s Eve: fireworks, parties and dinner</a></p><script>if(Date.now()>Date.parse('2027-01-01T06:00:00Z'))document.getElementById('nyeLink').remove()</script>
     <div class="big6" id="evBig"></div>
   </div>
 </section>
@@ -142,6 +143,7 @@
 document.getElementById('footCities').innerHTML=GIG_CITIES.map(c=>`<li><a href="${GIG_CITY_URL(c)}">${c.n}${GIG_OPEN(c)?'':' <small style="opacity:.7">(soon)</small>'}</a></li>`).join('');
 </script>
 <script src="events-jax-beach.js"></script>
+<script src="event-links.js"></script>
 <script src="events.js"></script>
 </body>
 </html>

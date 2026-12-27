@@ -6,12 +6,12 @@
 <title>Advertise | Guest Insiders Guide</title>
 <link rel="icon" href="images/gig-icon.svg" type="image/svg+xml">
 <script>try{var t=localStorage.getItem('gig-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<meta name="description" content="Advertise with Guest Insiders: online listings, printed cards and promotions, and concierge resources in every city we cover.">
+<meta name="description" content="Advertise with Guest Insiders: city guide listings, printed guides and cards, featured placements and concierge resources.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Guest Insiders Guide">
 <meta property="og:title" content="Advertise | Guest Insiders Guide">
-<meta property="og:description" content="Advertise with Guest Insiders: online listings, printed cards and promotions, and concierge resources in every city we cover.">
-<meta property="og:image" content="https://guestinsidersguide.com/images/pt-hero.jpg">
+<meta property="og:description" content="Advertise with Guest Insiders: city guide listings, printed guides and cards, featured placements and concierge resources.">
+<meta property="og:image" content="https://guestinsidersguide.com/images/adv-courtyard-band.jpg">
 <meta property="og:url" content="https://guestinsidersguide.com/advertise">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://guestinsidersguide.com/advertise">
@@ -51,52 +51,105 @@
   <a class="btn" href="advertise.html">Advertise with us</a>
 </div>
 
-<style>.hero{min-height:min(70vh,600px)}</style>
+<style>
+.hero{min-height:min(70vh,600px)}
+.adv-opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px}
+@media(max-width:1080px){.adv-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.adv-opts{grid-template-columns:minmax(0,1fr)}}
+.adv-opt{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.adv-opt img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover}
+.adv-opt div{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.adv-opt p{color:var(--soft);margin-top:6px}
+.adv-opt ul{margin:12px 0 18px;padding-left:18px;color:var(--soft);font-size:15px}
+.adv-opt li+li{margin-top:4px}
+.adv-opt a{margin-top:auto;padding:8px 0;font-weight:700;color:var(--coralInk)}
+.adv-see{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.adv-art{display:grid;gap:18px}
+.adv-snap{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--navy);box-shadow:0 14px 34px rgb(23 35 56/.24)}
+.adv-snap i{display:block;padding:9px 14px;color:#dfe5ef;font-size:13px;font-style:normal;text-align:center}
+.adv-snap img{display:block;width:100%;height:auto}
+.adv-live{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;box-shadow:0 14px 34px rgb(23 35 56/.14)}
+.adv-live img{display:block;width:100%;height:100%;min-height:112px;object-fit:cover}
+.adv-live span{display:block;padding:16px 18px 20px}
+.adv-live small{display:block;color:var(--coralInk);font-weight:700;font-size:13px}
+.adv-live b{display:block;font:700 24px/1.2 "Playfair Display",Georgia,serif;margin:4px 0}
+.adv-live em{font-style:normal;color:var(--soft);font-size:15px}
+@media(max-width:860px){.adv-see{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.adv-live{grid-template-columns:112px minmax(0,1fr)}.adv-live span{padding:12px 14px}.adv-live b{font-size:20px}}
+.adv-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+@media(max-width:760px){.adv-more{grid-template-columns:minmax(0,1fr)}}
+.adv-more article{display:flex;flex-direction:column;background:var(--card);color:var(--ink);border-radius:20px;overflow:hidden}
+.adv-more img{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.adv-note{display:block;padding:12px 26px;background:var(--tint);color:var(--ink);font-size:14px;line-height:1.45}
+.adv-more article>div{display:flex;flex-direction:column;flex:1;align-items:flex-start;padding:24px 26px 28px}
+.adv-more h3{font-size:26px}
+.adv-more p{color:var(--soft);margin-top:8px}
+.adv-more ul{margin:14px 0 22px;padding-left:18px;color:var(--soft)}
+.adv-more li+li{margin-top:4px}
+.adv-more .btn{margin-top:auto}
+.faq{margin-top:26px;border-top:1px solid var(--line);max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;padding:18px 0;font-weight:700;font-size:18px}
+.faq p{color:var(--soft);padding:0 0 20px;max-width:65ch}
+</style>
 <main>
 <section class="hero">
-  <img src="images/pt-hero.jpg" alt="Friends raising cocktails over dinner at a restaurant at sunset" fetchpriority="high">
+  <img src="images/adv-courtyard-band.jpg" alt="A live band playing on an outdoor stage under a huge oak hung with lanterns, with guests at picnic tables" fetchpriority="high" style="object-position:75% 45%">
   <div class="in">
     <span class="kicker">Advertise</span>
     <h1>Be the place guests hear about</h1>
-    <p>Visitors want local recommendations, and concierges want reliable ones to give. Guest Insiders puts your business in front of both, online and in person, in every city we cover.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn" href="#inquire">Inquire</a><a class="btn ghost" href="tel:+19043475955">Call 904-347-5955</a></div>
+    <p>Reach visitors before they arrive, during their stay and while they’re deciding where to dine, shop and explore.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn" href="#inquire">Request advertising information</a><a class="btn ghost" href="tel:+19043475955">Call 904-347-5955</a></div>
   </div>
 </section>
 
 <section class="band adv-intro">
   <div class="wrap">
-    <h2>Be the place hotel guests are told to go</h2>
-    <p class="lede">Not a directory. A recommendation. Our guides are open only to selected businesses and backed by real relationships with hotels and concierges.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn" href="#inquire">Book a free marketing consult</a><a class="btn ghost" href="st-augustine.html#featured">See a featured listing</a></div>
+    <h2>Not a directory. A recommendation.</h2>
+    <p class="lede">Our guides are open only to selected businesses and backed by real relationships with hotels and concierges. Three reasons to partner with us:</p>
+    <ul class="rules">
+      <li><b>Show up at the right moment</b><span>Reach visitors who are already looking for local experiences.</span></li>
+      <li><b>Stand out in your category</b><span>Be one of a few well-chosen places, not one of hundreds.</span></li>
+      <li><b>Bring guests straight to you</b><span>Direct links to your own website, menu or booking page.</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="band" style="padding-top:0">
+<section class="band sand" id="options">
   <div class="wrap">
-    <h2>Three ways to reach visitors</h2>
-    <p class="lede">Built on over 20 years of hospitality experience in Florida. Packages are mixed to fit each business.</p>
-    <div class="three">
-      <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></div><h3>Online listing</h3><p>Your business in your city’s guide, with your address, directions, a short description, your photos and a direct link to your own website.</p></div>
-      <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h11l5 5v9H4z"/><path d="M15 5v5h5M8 14h8M8 17h5"/></svg></div><h3>Cards &amp; promotions</h3><p>Printed advertising cards and promotions, placed where guests and concierges pick them up while they plan their day.</p></div>
-      <div class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 17h16M6 17a6 6 0 0112 0M12 8V6M10 6h4"/></svg></div><h3>Concierge resources</h3><p>We keep concierges stocked with current local resources, so when a guest asks where to go, your business is on the list.</p></div>
+    <h2>Get discovered. Get chosen.</h2>
+    <p class="lede">Four ways to reach visitors, mixed to fit your business.</p>
+    <div class="adv-opts">
+      <article class="adv-opt"><img src="images/adv-city-guide-phone.jpg" alt="The St. Augustine mobile guide on a phone, showing Historic Dining and Tours &amp; Sails, with an arrow that says: add your listing here" loading="lazy"><div><h3>City guide listing</h3><p>Introduce your business to guests planning their day.</p><ul><li>Your photos and a short description</li><li>Address and directions</li><li>A direct link to your own website</li><li>A place in the guide categories that fit you</li></ul><a href="#inquire" data-opt="City guide listing">Ask about a listing</a></div></article>
+      <article class="adv-opt"><img src="images/adv-historic-guide.jpg" alt="The printed Saint Augustine Historic Dining Guide, cover and inside pages with a walking map" loading="lazy"><div><h3>Printed advertising</h3><p>Something guests can pick up and take with them.</p><ul><li>Signature and category printed guides</li><li>Promotional cards and brochures</li><li>QR codes that open the guide and your offers</li></ul><a href="#inquire" data-opt="Printed advertising">Ask about print</a></div></article>
+      <article class="adv-opt"><img src="images/adv-waterfront.jpg" alt="Sunset over the dock at Cap’s on the Water in St. Augustine" loading="lazy"><div><h3>Featured placements &amp; perks</h3><p>Premium visibility, plus a reason to visit.</p><ul><li>Featured spots and banners</li><li>Exclusive guest offers</li><li>Seasonal promotions</li></ul><a href="#inquire" data-opt="Featured placements and perks">Ask about featured spots</a></div></article>
+      <article class="adv-opt"><img src="images/cordova-chophouse.jpg" alt="The dining room at Cordova Chophouse" loading="lazy"><div><h3>Concierge resources</h3><p>When a guest asks where to go, your business is on the list.</p><ul><li>Concierges kept stocked with current local resources</li><li>Referrals from hotel front desks</li></ul><a href="#inquire" data-opt="Concierge resources">Ask about hotel referrals</a></div></article>
     </div>
-    <div class="stats">
-      <div class="stat"><b>20+</b><span>years in hospitality marketing</span></div>
-      <div class="stat"><b>450+</b><span>hotel rooms on the First Coast</span></div>
-      <div class="stat"><b>100,000</b><span>printed guides, Jan–Jun 2027 (St. Augustine)</span></div>
-      <div class="stat"><b>15</b><span>cities in 4 states</span></div>
+  </div>
+</section>
+
+<section class="band" id="examples">
+  <div class="wrap adv-see">
+    <div>
+      <h2>Your listing, where guests are looking</h2>
+      <p class="lede">Our guide is organized the way visitors decide: by what they feel like doing next. Your story, photos and offer are there at the moment they choose.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px"><a class="btn ghost" href="index.html">See the St. Augustine guide</a></div>
+    </div>
+    <div class="adv-art">
+      <a class="adv-snap" href="index.html" aria-label="Open the St. Augustine guide"><i aria-hidden="true">guestinsidersguide.com</i><img src="images/adv-guide-snapshot.jpg" width="1100" height="699" alt="The Guest Insiders Guide homepage: St. Augustine, the way locals see it, with a search box and buttons for Waterfront, Coffee, Rainy day, With kids, Date night and Ghost tour" loading="lazy"></a>
+      <a class="adv-live" href="index.html#featured"><img src="images/sa-collage-feature.jpg" alt="Two plated dishes at Collage restaurant" loading="lazy"><span><small>In the guide now</small><b>Collage</b><em>See this featured listing</em></span></a>
     </div>
   </div>
 </section>
 
 <section class="band sand">
   <div class="wrap">
-    <h2>From first call to first guest</h2>
-    <div class="steps">
-      <div class="step"><strong>Reach out</strong><p>Fill in the short form, call or email. It takes two minutes.</p></div>
-      <div class="step"><strong>Planning call</strong><p>We talk through your goals, the guests you want and your budget.</p></div>
-      <div class="step"><strong>Confirm your details</strong><p>We check your address, website and description with you, and you send the photos you want guests to see.</p></div>
-      <div class="step"><strong>Go live online &amp; in print</strong><p>Your listing goes into your city’s guide, and your cards and promotions go where guests and concierges will see them.</p></div>
+    <h2>Local expertise, growing reach</h2>
+    <div class="stats">
+      <div class="stat"><b>20+</b><span>years connecting guests and local businesses, since 2002</span></div>
+      <div class="stat"><b>450+</b><span>hotel rooms on the First Coast</span></div>
+      <div class="stat"><b>100,000</b><span>printed St. Augustine guides planned for January–June 2027</span></div>
+      <div class="stat"><b>15</b><span>cities in 4 states</span></div>
     </div>
   </div>
 </section>
@@ -105,29 +158,70 @@
   <div class="wrap">
     <h2>Who we feature</h2>
     <p class="lede">The places visitors look for first.</p>
-    <div class="tags"><span>Restaurants</span><span>Coffee shops</span><span>Bars</span><span>Spas</span><span>Watersports</span><span>Tours</span><span>Gift shops</span><span>Attractions</span></div>
+    <div class="tags"><span>Restaurants &amp; dining</span><span>Bars &amp; nightlife</span><span>Coffee &amp; brunch</span><span>Tours &amp; attractions</span><span>Watersports</span><span>Shopping &amp; gifts</span><span>Events</span><span>Art galleries</span><span>Arts &amp; culture</span><span>Spas &amp; wellness</span></div>
+    <h3 style="margin-top:44px;font-size:28px">The questions our St. Augustine guide answers</h3>
+    <p class="lede">Each page is built around something visitors want to know, so your business shows up beside the right question.</p>
+    <ul class="rules">
+      <li><b>Where should we eat?</b><span><a href="waterfront-dining.html">Waterfront dining</a>, <a href="historic-dining.html">historic dining</a> and <a href="breakfast-and-lunch.html">breakfast &amp; lunch</a></span></li>
+      <li><b>What is there to do?</b><span><a href="historic-attractions.html">Historic attractions</a> and <a href="on-the-water.html">time on the water</a></span></li>
+      <li><b>What’s on while we’re here?</b><span><a href="st-augustine-events.html">Festivals, concerts and markets</a></span></li>
+      <li><b>Where can we shop?</b><span><a href="shopping-and-galleries.html">Shops and galleries</a> and <a href="st-george-street.html">St. George Street</a></span></li>
+      <li><b>Which beach is best for us?</b><span><a href="beaches.html">Beaches from Vilano to St. Augustine Beach</a></span></li>
+      <li><b>How do we plan it all?</b><span><a href="st-augustine-plan.html">The trip planner</a></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band navyband" id="more">
+  <div class="wrap">
+    <h2>More ways to win guests</h2>
+    <p class="lede">Get to know the concierges, and let our team make everything guests see.</p>
+    <div class="adv-more">
+      <article><img src="images/adv-concierge-club.jpg" width="1120" height="560" alt="Florida Concierge Club logo" loading="lazy"><div><h3>Become a member of the Florida Concierge Club</h3><p>Meet the people guests ask first. The club connects local businesses with concierges and hotel teams.</p><ul><li>Introduce your business to concierges</li><li>Share your special offers with hotel teams</li><li>Be listed as a member in the club brochure and online</li></ul><a class="btn" href="#inquire" data-opt="Florida Concierge Club membership">Become a member</a></div></article>
+      <article><img src="images/adv-client-cards.jpg" width="1120" height="560" alt="Guest cards for Diamonds International, Hard Rock Cafe Key West, Ron Jon Surf Shop and Emeralds International" loading="lazy"><small class="adv-note"><b>Brands we have placed &amp; represented.</b> Offers shown are not valid for redemption. Ask your concierge for current promotions.</small><div><h3>Full agency and design services</h3><p>Our team at Xenia Agency handles everything from the first sketch to the final ad placement.</p><ul><li>Hospitality marketing</li><li>Logos, branding and web design</li><li>Menus, brochures, rack cards and offer cards</li><li>Social media, email and ad placement</li></ul><a class="btn" href="#inquire" data-opt="Agency and design services">Start a project</a></div></article>
+    </div>
   </div>
 </section>
 
 <section class="band sand" id="inquire">
   <div class="wrap formwrap">
     <div>
-      <h2>Talk to us</h2>
-      <p class="lede">St. Augustine listings are open now. In every other city, get in early and be part of the guide from day one.</p>
-      <div class="contact-list"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><a href="tel:+19043475955">904-347-5955</a><a href="advertise.html#inquire">Book a free marketing consult</a></div>
+      <h2>Get your business in front of visitors</h2>
+      <p class="lede">St. Augustine listings are open now. In every other city, get in early and be there from day one.</p>
+      <p class="lede">Not sure which option fits? The consultation is free, and we’ll recommend what suits your business.</p>
+      <div class="contact-list"><a href="mailto:hello@guestinsiders.com">hello@guestinsiders.com</a><a href="tel:+19043475955">904-347-5955</a><a href="all-cities.html#book">Book a free marketing consult</a></div>
     </div>
     <form class="gform" id="advForm" novalidate name="advertise-inquiry" method="POST">
       <input type="hidden" name="form-name" value="advertise-inquiry"><input type="hidden" name="_subject" value="Advertising inquiry from guestinsidersguide.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
       <p hidden><label>Leave this empty <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
-      <label for="an">Your name<input id="an" name="name" autocomplete="name"></label>
-      <label for="ab">Business name<input id="ab" name="business" autocomplete="organization"></label>
+      <label for="an">Your name<input id="an" name="name" autocomplete="name" aria-describedby="anErr"></label>
+      <span class="err" id="anErr" hidden>Please enter your name.</span>
+      <label for="ab">Business name<input id="ab" name="business" autocomplete="organization" aria-describedby="abErr"></label>
+      <span class="err" id="abErr" hidden>Please enter your business name.</span>
       <label for="ac">City<select id="ac" name="city"></select></label>
-      <label for="at">Type of business<select id="at" name="interest"><option>Restaurant or café</option><option>Bar or nightlife</option><option>Tour or attraction</option><option>Watersports</option><option>Spa or wellness</option><option>Shop or gallery</option><option>Something else</option></select></label>
+      <label for="at">Type of business<select id="at" name="interest"><option>Restaurant or café</option><option>Bar or nightlife</option><option>Tour or attraction</option><option>Watersports</option><option>Spa or wellness</option><option>Shop or gallery</option><option>Event</option><option>Arts or culture</option><option>Something else</option></select></label>
+      <label for="ao">I’m interested in<select id="ao" name="advertising_option"><option>Not sure, let’s discuss</option><option>City guide listing</option><option>Printed advertising</option><option>Featured placements and perks</option><option>Concierge resources</option><option>Florida Concierge Club membership</option><option>Agency and design services</option><option>Several of these</option></select></label>
       <label for="ae">Email<input id="ae" name="email" type="email" autocomplete="email" aria-describedby="aeErr"></label>
       <span class="err" id="aeErr" hidden>Please enter a valid email address.</span>
+      <label for="ap">Phone (optional)<input id="ap" name="phone" type="tel" autocomplete="tel"></label>
+      <label for="aw">Business website (optional)<input id="aw" name="website" inputmode="url" autocomplete="url"></label>
+      <label for="am">Tell us more (optional)<textarea id="am" name="message" rows="3"></textarea></label>
       <button class="btn" type="submit">Send my inquiry</button>
       <p class="ok" id="aOk" hidden role="status"></p>
     </form>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Questions businesses ask us</h2>
+    <div class="faq">
+      <details><summary>Will visitors be able to go straight to my website?</summary><p>Yes. Your listing links directly to your own website, menu or booking page, so guests deal with you, not with us.</p></details>
+      <details><summary>How do visitors find the guide?</summary><p>Through hotel concierges and front desks, the QR codes on our printed guides and cards, online search and our own advertising.</p></details>
+      <details><summary>What do I need for a listing?</summary><p>A business description, photos, your website and location, and any menus or booking links. If you need help with photos or wording, we can talk about creative support.</p></details>
+      <details><summary>Can I run an exclusive guest offer?</summary><p>Yes. A complimentary drink, a buy-one-get-one offer or an admission discount could all work. We agree the terms and who can use it with you.</p></details>
+      <details><summary>How do I find out the advertising rates?</summary><p>Tell us about your business and city. We’ll send the available placements, rates and our recommendations, with no obligation.</p></details>
+    </div>
   </div>
 </section>
 </main>
@@ -166,8 +260,12 @@ document.getElementById('footCities').innerHTML=GIG_CITIES.map(c=>`<li><a href="
 const $=s=>document.querySelector(s);
 $('#ac').innerHTML=GIG_CITIES.map(c=>`<option value="${c.slug}">${GIG_WHERE(c)}${GIG_OPEN(c)?' (listings open)':' (get in early)'}</option>`).join('');
 const pre=new URLSearchParams(location.search).get('city');if(pre&&GIG_CITIES.some(c=>c.slug===pre))$('#ac').value=pre;
-$('#advForm').addEventListener('submit',e=>{e.preventDefault();const em=$('#ae'),ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value.trim());
-  $('#aeErr').hidden=ok;em.setAttribute('aria-invalid',String(!ok));if(!ok){em.focus();return}
+// the "Ask about…" links choose the matching option in the form
+document.querySelectorAll('[data-opt]').forEach(a=>a.addEventListener('click',()=>{$('#ao').value=a.dataset.opt}));
+$('#advForm').addEventListener('submit',e=>{e.preventDefault();let bad=null;
+  for(const [id,test] of [['an',/\S/],['ab',/\S/],['ae',/^[^\s@]+@[^\s@]+\.[^\s@]+$/]]){const el=$('#'+id),ok=test.test(el.value.trim());
+    $('#'+id+'Err').hidden=ok;el.setAttribute('aria-invalid',String(!ok));if(!ok&&!bad)bad=el}
+  if(bad){bad.focus();return}
   GIG_SEND(e.target,$('#aOk'),'Thanks! Your inquiry is on its way. We’ll be in touch soon.')});
 }
 </script>
