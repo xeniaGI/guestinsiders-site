@@ -34,14 +34,28 @@ mb.before(tb);paint();
 }
 
 // Forms: post a form in the background and show a status line.
+// Paste the Web3Forms access key between the quotes (it is safe to be public).
+const GIG_W3F_KEY='f2e4736b-15f7-428b-8ace-c3095686fc35';
 window.GIG_SEND=(form,box,okText)=>{
   const btn=form.querySelector('[type=submit]');if(btn)btn.disabled=true;
   box.hidden=false;box.textContent='Sending…';
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),20000);
   const mail=(document.querySelector('footer a[href^="mailto:"]')||{}).textContent||'us';
   const tel=(document.querySelector('footer a[href^="tel:"]')||{}).textContent;
-  fetch('https://formsubmit.co/ajax/hello@guestinsiders.com',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded','Accept':'application/json'},body:new URLSearchParams(new FormData(form)).toString()})
+  // Web3Forms when a key is set below; FormSubmit until then
+  const fd=new FormData(form);let url,opts;
+  if(GIG_W3F_KEY){const o={access_key:GIG_W3F_KEY,from_name:'Guest Insiders Guide website',subject:fd.get('_subject')||'Inquiry from guestinsidersguide.com',botcheck:fd.get('_honey')||''};
+    for(const [k,v] of fd)if(!k.startsWith('_')&&k!=='form-name')o[k]=v;if(o.email)o.replyto=o.email;
+    url='https://api.web3forms.com/submit';opts={headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(o)};}
+  else{url='https://formsubmit.co/ajax/hello@guestinsiders.com';opts={headers:{'Content-Type':'application/x-www-form-urlencoded','Accept':'application/json'},body:new URLSearchParams(fd).toString()};}
+  fetch(url,{method:'POST',signal:ctl.signal,...opts})
     .then(r=>{if(!r.ok)throw new Error(r.status);return r.text()})
     .then(t=>{let j={};try{j=JSON.parse(t)}catch(e){}if(j.success===false||j.success==='false')throw new Error(j.message||'not sent');box.textContent=okText;form.reset()})
-    .catch(()=>{box.textContent=`Sorry, that didn’t go through. Please email ${mail}${tel?' or call '+tel:''}.`})
-    .finally(()=>{if(btn)btn.disabled=false});
+    .catch(()=>{
+      // the send failed or took too long: offer the same inquiry as a ready-to-send email, so no lead is lost
+      const lines=[...new FormData(form)].filter(([k,v])=>!k.startsWith('_')&&k!=='form-name'&&String(v).trim()).map(([k,v])=>k.replace(/[-_]/g,' ')+': '+v);
+      const subj=(form.querySelector('[name=_subject]')||{}).value||'Inquiry from guestinsidersguide.com';
+      const href='mailto:hello@guestinsiders.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(lines.join('\n'));
+      box.innerHTML='Sorry, that didn’t go through. <a href="'+href+'" style="font-weight:700">Send it by email instead</a>'+(tel?' or call '+tel:'')+'.';})
+    .finally(()=>{clearTimeout(timer);if(btn)btn.disabled=false});
 };
